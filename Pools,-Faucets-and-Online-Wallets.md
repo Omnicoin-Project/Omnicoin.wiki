@@ -28,6 +28,12 @@ Pools, Faucets and Online Wallets
   _CUDAMiner is a fork of CGMiner which specializes in mining with CUDA cores. A CUDA core is the same as a stream processor or ALU, only NVIDIA has made it 'smarter' and capable of more complex things. This means there are fewer of them on each graphics card as they're naturally more expensive to produce and physically larger to fit on the die. This is one of the major reasons why AMD outperforms NVIDIA. Get CUDAMiner if you are using NVIDIA graphics._
   - Pooler's CPUMiner - [Download](url=https://bitcointalk.org/index.php?topic=55038.0).
   _If you don't have a graphics card (using onboard or integrated graphics instead) your only option is to mine with your CPU. It doesn't come close to the performance of the GPU miners listed above, but you can still participate and earn some omnicoins to play around with._
-4. 
+4. **Extract you chosen miner**
+5. **Create a batch file to run the miner** - create a batch file named run.bat inside the miner directory. Inside the file, choose the appropriate code for your miner, just replace username, workername and password with the values in step 2:
+  - 'cgminer.exe --scrypt -o stratum+tcp://192.99.42.54:3333 -O username.workername:password'
+  - 'cudaminer.exe -o stratum+tcp://192.99.42.54:3333 -O username.workername:password'
+  - 'minerd.exe --url=stratum+tcp://192.99.42.54:3333 --userpass=username.workername:password'
+6. **Find your GPU/CPU [here](https://litecoin.info/Mining_hardware_comparison)** - If you find your CPU/GPU then copy the parameters given to the end of the line in step 5
+7. **Run run.bat**
 
 _Thanks to ['Snorlax](http://www.hackforums.net/member.php?action=profile&uid=44755) for the mining tutorial_
