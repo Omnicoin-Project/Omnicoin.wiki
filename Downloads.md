@@ -12,7 +12,7 @@ Mac
 [Dropbox Link](https://www.dropbox.com/s/67b5a1d1tu5jfop/OmniCoin-Qt-Mac.dmg)
 
 Linux
-=====
+=============
 _Instructions for compiling on Linux:_
 
 1. **Install Git** We'll be using Git to download the source code.
