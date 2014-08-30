@@ -37,7 +37,10 @@ _Thanks to [Xen0n](http://www.hackforums.net/member.php?action=profile&uid=17877
 
 Configuration File
 ==================
-_This is the omnicoin.conf file:_
+_This is the omnicoin.conf file, stored in your Omnicoin directory_
+
+_**Note:** You do not need to have the rpcuser, rpcpassword, rpcport, server, or daemon lines. They are just there for example, and if you're just using it privately, it's strongly suggested that you remove them, leaving just the addnode lines._
+
 ```
 rpcuser=OmnicoinUserNameChangeMePls
 rpcpassword=PaSswordDON'tKEePThisAsThis
