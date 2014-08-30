@@ -11,3 +11,5 @@ It is advised that you encrypt your wallet to help prevent someone from accessin
 Other recommended safety precautions:
 - Print out a paper copy of your private keys. Go to Help > Debug Window > Console and type "dumpprivkey OMNICOINADDRESS" for each of your addresses in your wallet. Copy each private key to a text file and then print it out and store it somewhere safe.
 - Backup your wallet on a flash drive (or somewhere else safe but seperate to your pc). Go to your [wallet location](https://github.com/Omnicoin-Project/Omnicoin/wiki/Downloads#wallet-locations) and copy wallet.dat to a USB flash drive.
+
+If you have any problems, please read the Frequently Asked Questions or contact a member of the omnicoin team.
