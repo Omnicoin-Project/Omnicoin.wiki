@@ -1,5 +1,5 @@
-Service List
-============
+Service and Products
+====================
 
 ##Table of Contents
 * [Pools](#pools)
