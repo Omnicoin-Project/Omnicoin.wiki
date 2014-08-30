@@ -29,3 +29,8 @@ Reward Half: 100010 blocks, or roughly 208 days
 **Magic Bytes:** \0xd4\0xcb\0xa1\0xef
 
 **Algorithm:** Scrypt
+
+
+If you want to generate a custom OMC address using vanitygen, use this command:
+'vanitygen -X 115 oMesh'
+Replace Mesh with whatever you want at the start of your address.
