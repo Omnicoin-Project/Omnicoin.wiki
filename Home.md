@@ -29,3 +29,4 @@ Wiki todo list:
 - fix current pages
 - add method for new service/product submissions
 - Do something with the tutorials on mining, etc
+- add more FAQs
