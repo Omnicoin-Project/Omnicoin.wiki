@@ -63,3 +63,5 @@ Unfortunately that means you're out of luck, there is nothing that can be done. 
 ## My antivirus deleted my wallet?
 
 Some antivirus software will detect omnicoin-qt as a false positive. If this happens to you, DON'T PANIC. You have not lost your coins. Your antivirus only deleted the omnicoin-qt executable but your wallet.dat is safe. Make sure you back it up just in case, then simply re-download the wallet and add it to your antivirus exclusions list before you run it.
+
+_Thanks to [Aceman](http://www.hackforums.net/member.php?action=profile&uid=934881) for some of the frequently asked troubleshooting advice_
