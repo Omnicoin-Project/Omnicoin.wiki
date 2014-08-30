@@ -14,7 +14,9 @@ https://www.dropbox.com/s/67b5a1d1tu5jfop/OmniCoin-Qt-Mac.dmg
 Linux
 =====
 Download the source from the Omnicoin github repository, and compile:
-[b]1) Install Git[/b] We'll be using Git to download the source code.
+
+1. *Install Git* We'll be using Git to download the source code.
+
 `sudo apt-get update && sudo apt-get update
 sudo apt-get install build-essential libglib2.0-dev libglibmm-2.4-dev libboost-all-dev libdb++-dev autoconf automake ncurses-dev git ca-certificates libdb++-dev`
 
