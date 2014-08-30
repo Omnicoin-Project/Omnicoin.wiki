@@ -37,6 +37,7 @@ _Thanks to [Xen0n](http://www.hackforums.net/member.php?action=profile&uid=17877
 
 Configuration File
 ==================
+_This is the omnicoin.conf file_
 ```
 rpcuser=OmnicoinUserNameChangeMePls
 rpcpassword=PaSswordDON'tKEePThisAsThis
