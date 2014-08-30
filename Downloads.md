@@ -21,22 +21,21 @@ Download the source from the Omnicoin github repository, and compile:
 sudo apt-get install build-essential libglib2.0-dev libglibmm-2.4-dev libboost-all-dev libdb++-dev autoconf automake ncurses-dev git ca-certificates libdb++-dev`
 
 
-[b]2) Clone (aka download) OmniCoin[/b]
-[code]
-git clone https://github.com/omnicoinsource/Omnicoin.git omc
-[/code]
+2. **Clone (aka download) OmniCoin**
 
-[b]3) Enter the leveldb directory to perform a fix[/b]
-[code]
-cd omc/src/leveldb
+`git clone https://github.com/omnicoinsource/Omnicoin.git omc`
+
+
+3. **Enter the leveldb directory to perform a fix**
+
+`cd omc/src/leveldb
 chmod +x build_*
 make
-make libleveldb.a libmemenv.a
-[/code]
+make libleveldb.a libmemenv.a`
 
-[b]4) Possibly successfully build it[/b]
-[code]
-make -f makefile.unix USE_UPNP=-
+
+4. **Possibly successfully build it**
+
+`make -f makefile.unix USE_UPNP=-
 strip ./OmniCoind
-sudo cp ./OmniCoind /usr/bin/OmniCoind
-[/code]
+sudo cp ./OmniCoind /usr/bin/OmniCoind`
