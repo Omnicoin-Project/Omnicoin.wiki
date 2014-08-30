@@ -18,12 +18,12 @@ w32tm /REGISTER
 
 _Yes, two /UNREGISTER commands is indeed correct. (Thanks Cryptic™ for the tip)_
 
-Fix 4: You may have the wrong version of Omnicoin. Aurora's version was a nice start, but we've since nuked everything, so all old Omnicoins, and the entire blockchain is incompatible with the new version (Basically, if you downloaded it before April 5th, 2014, it's the wrong version). Either redownload it from this thread, or from the Omnicoin Website, and repeat the data directory nuking from the previous fix, run the new binary, and go from there. That should fix it all up. 
+- **Fix 4:** You may have the wrong version of Omnicoin. Aurora's version was a nice start, but we've since nuked everything, so all old Omnicoins, and the entire blockchain is incompatible with the new version (Basically, if you downloaded it before April 5th, 2014, it's the wrong version). Either redownload it from this thread, or from the Omnicoin Website, and repeat the data directory nuking from the previous fix, run the new binary, and go from there. That should fix it all up. 
 
-What's an Omnicoin worth?
+##What's an Omnicoin worth?
 
 Head on over to AllCrypt's OMC Market, and check it out. 
 
-My wallet's constantly out of sync. What do I do?
+##My wallet's constantly out of sync. What do I do?
 
 Chances are, if it's constantly out of sync, you either aren't connected to functional nodes, in which case, see the first FAQ. However, this may also be due to a corrupted blockfile. In which case, you should back up your wallet.dat file from the data directory, and then delete the data directory entirely. After that's done, restart the Omnicoin-qt client, and it should start synchronizing. If it doesn't, close it down, and drop in the omnicoin.conf file to the recreated data directory along with your wallet.dat file. If it does work, still close it down, and drop your wallet.dat file back in, overwriting the one created by the program. 
