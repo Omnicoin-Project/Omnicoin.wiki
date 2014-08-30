@@ -1,4 +1,7 @@
-Welcome to the Omnicoin wiki!
+<div align="center">
+#Welcome to the official Omnicoin Wiki
+<img src="http://s27.postimg.org/5o7jqu103/omc.png" />
+</div>
 
 ##Table of Contents
 * [Services and Products](https://github.com/Omnicoin-Project/Omnicoin/wiki/Services-and-Products)
@@ -17,5 +20,3 @@ Omnicoin Github project: https://github.com/Omnicoin-Project
 Block explorer: https://omnicha.in/
 
 Hackforums Official Omnicoin thread: http://hackforums.net/showthread.php?tid=4133835
-
-<div align="center"><img src="http://s27.postimg.org/5o7jqu103/omc.png" /></div>
