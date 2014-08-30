@@ -12,6 +12,7 @@
 * [Frequently Asked Questions](https://github.com/Omnicoin-Project/Omnicoin/wiki/FAQ)
 * [Technical information](https://github.com/Omnicoin-Project/Omnicoin/wiki/Specifications-and-Technical-Information)
 
+##About Omnicoin
 Omnicoin is an experiment in the creation, implementation, and integration of a cryptocurrency with MyBB community software in mind. 
 Originally created by a member of HackForums.net it's grown beyond that initial ideal and has moved into a wider realm of possibility. 
 With a new launch of version 2 (OMCv2), a new team, and renewed focus Omnicoin promises to gain ground which no other crypto currency has tread.
