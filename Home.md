@@ -1,7 +1,7 @@
 Welcome to the Omnicoin wiki!
 
 ##Table of Contents
-* [Services and Products](https://github.com/Omnicoin-Project/Omnicoin/wiki/Service-List)
+* [Services and Products](https://github.com/Omnicoin-Project/Omnicoin/wiki/Services-and-Products)
 * [Pools, Faucets and Online-Wallets](https://github.com/Omnicoin-Project/Omnicoin/wiki/Pools,-Faucets-and-Online-Wallets)
 
 _Sites:_
