@@ -26,3 +26,4 @@ Hackforums Official Omnicoin thread: http://hackforums.net/showthread.php?tid=41
 Wiki todo list:
 - fix current pages
 - add method for new service/product submissions
+- Do something with the tutorials on mining, etc
