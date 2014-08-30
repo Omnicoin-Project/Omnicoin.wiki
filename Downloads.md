@@ -35,6 +35,8 @@ _Instructions for compiling on Linux:_
 
 _Thanks to [Xen0n](http://www.hackforums.net/member.php?action=profile&uid=1787706) and [Crypto Miner](http://www.hackforums.net/member.php?action=profile&uid=1302310)_
 
+Alternate tutorial: http://www.hackforums.net/showthread.php?tid=4158709
+
 Configuration File
 ==================
 _This is the omnicoin.conf file, stored in your Omnicoin directory_
