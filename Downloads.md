@@ -1,15 +1,13 @@
 Windows
 =======
-https://db.tt/Ctevc9xb
-
-http://www.mediafire.com/download/skj1rlih3esf2ey/windows.zip
-
-http://omnicoin.cc/Omnicoin_v2_QT_win.zip
+[Dropbox Link](https://db.tt/Ctevc9xb)
+[Mediafire Link](http://www.mediafire.com/download/skj1rlih3esf2ey/windows.zip)
+[Mirrow 1](http://omnicoin.cc/Omnicoin_v2_QT_win.zip)
 
 
 Mac
 ===
-https://www.dropbox.com/s/67b5a1d1tu5jfop/OmniCoin-Qt-Mac.dmg
+[Dropbox Link](https://www.dropbox.com/s/67b5a1d1tu5jfop/OmniCoin-Qt-Mac.dmg)
 
 Linux
 =====
