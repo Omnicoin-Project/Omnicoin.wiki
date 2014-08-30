@@ -30,4 +30,4 @@ Pools, Faucets and Online Wallets
   _If you don't have a graphics card (using onboard or integrated graphics instead) your only option is to mine with your CPU. It doesn't come close to the performance of the GPU miners listed above, but you can still participate and earn some omnicoins to play around with._
 4. 
 
--Thanks to ['Snorlax](http://www.hackforums.net/member.php?action=profile&uid=44755) for the mining tutorial_
+_Thanks to ['Snorlax](http://www.hackforums.net/member.php?action=profile&uid=44755) for the mining tutorial_
