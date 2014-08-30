@@ -35,3 +35,7 @@ _If you want to generate a custom OMC address using vanitygen, use this command:
 'vanitygen -X 115 oMesh'
 
 _(Replace Mesh with whatever you want at the start of your address.)_
+
+###Setting up nodes
+[Windows VPS](http://www.hackforums.net/showthread.php?tid=4221189)
+[Unix VPS](http://www.hackforums.net/showthread.php?tid=4212850)
