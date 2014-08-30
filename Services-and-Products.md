@@ -1,4 +1,4 @@
-Service and Products
+Services and Products
 ====================
 
 ##Table of Contents
