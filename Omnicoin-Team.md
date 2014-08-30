@@ -1,12 +1,12 @@
 The Omnicoin Team
 =================
 
-[**Crypto™**](http://www.hackforums.net/member.php?action=profile&uid=1088934) - Omnicoin Project Lead. I put out fires.
-[**Doctor Blue**](http://www.hackforums.net/member.php?action=profile&uid=1439038) - Omnicoin Project Co-Lead. Standard bearer.
-[**Crypto Miner**](http://www.hackforums.net/member.php?action=profile&uid=1302310) - Omnicoin Lead Coder. Official bug squasher.
-[**Xen0n**](http://www.hackforums.net/member.php?action=profile&uid=1787706) - Omnicoin Website Manager. Makes the internet go round.
-[**Magicmann**](http://www.hackforums.net/member.php?action=profile&uid=1964831) - Omnicoin Community Manager. Helps me make you happier.
-[**Omniscient**](http://www.hackforums.net/member.php?action=profile&uid=) - Omnicoin Managing Agent. The Liaison between HackForums and the outside world. 
+- [**Crypto™**](http://www.hackforums.net/member.php?action=profile&uid=1088934) - Omnicoin Project Lead. I put out fires.
+- [**Doctor Blue**](http://www.hackforums.net/member.php?action=profile&uid=1439038) - Omnicoin Project Co-Lead. Standard bearer.
+- [**Crypto Miner**](http://www.hackforums.net/member.php?action=profile&uid=1302310) - Omnicoin Lead Coder. Official bug squasher.
+- [**Xen0n**](http://www.hackforums.net/member.php?action=profile&uid=1787706) - Omnicoin Website Manager. Makes the internet go round.
+- [**Magicmann**](http://www.hackforums.net/member.php?action=profile&uid=1964831) - Omnicoin Community Manager. Helps me make you happier.
+- [**Omniscient**](http://www.hackforums.net/member.php?action=profile&uid=) - Omnicoin Managing Agent. The Liaison between HackForums and the outside world. 
 
 ###Pool Team:
 (http://www.hackforums.net/member.php?action=profile&uid=1787706]**Xen0n**
