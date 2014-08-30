@@ -27,4 +27,4 @@ The Omnicoin Team
 - [**Aurora**](http://www.hackforums.net/member.php?action=profile&uid=888979) - You were the spark that started the Omnicoin wildfire. Thank you for V1!
 - [**Abraham Lincoln**](http://www.hackforums.net/member.php?action=profile&uid=1256441) - You've done so many good things.
 - [**ӍeshCollider**](http://www.hackforums.net/member.php?action=profile&uid=2015410) - Your work on Omnicoinj has set us forward immensely.
-And many more!
+- And many more!
