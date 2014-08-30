@@ -9,6 +9,7 @@
 * [Pools, Faucets and Online-Wallets](https://github.com/Omnicoin-Project/Omnicoin/wiki/Pools,-Faucets-and-Online-Wallets)
 * [Downloads](https://github.com/Omnicoin-Project/Omnicoin/wiki/Downloads)
 * [Omnicoin Team](https://github.com/Omnicoin-Project/Omnicoin/wiki/Omnicoin-Team)
+* [Frequently Asked Questions](https://github.com/Omnicoin-Project/Omnicoin/wiki/FAQ)
 
 Omnicoin is an experiment in the creation, implementation, and integration of a cryptocurrency with MyBB community software in mind. 
 Originally created by a member of HackForums.net it's grown beyond that initial ideal and has moved into a wider realm of possibility. 
