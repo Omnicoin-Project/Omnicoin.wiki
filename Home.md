@@ -28,9 +28,4 @@ Head over to the [getting started](https://github.com/Omnicoin-Project/Omnicoin/
 - [Official Block explorer](https://omnicha.in/)
 - [Hackforums Official Omnicoin thread](http://hackforums.net/showthread.php?tid=4133835)
 
-##Wiki todo list:
-- add method for new service/product submissions
-- Do something with the tutorials on mining, etc
-- add more FAQs
-
 _Wiki created by MeshCollider_
