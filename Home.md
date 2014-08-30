@@ -18,4 +18,5 @@ Block explorer: https://omnicha.in/
 
 Hackforums Official Omnicoin thread: http://hackforums.net/showthread.php?tid=4133835
 
-![alt tag](http://s27.postimg.org/5o7jqu103/omc.png)
+| ------------- |:----------------------------------------------------:| -----:|
+|               | ![alt tag](http://s27.postimg.org/5o7jqu103/omc.png) |       |
