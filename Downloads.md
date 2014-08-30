@@ -23,7 +23,7 @@ Download the source from the Omnicoin github repository, and compile:
   - `git clone https://github.com/Omnicoin-Project/Omnicoin.git`
 
 3. **Enter the leveldb directory to perform a fix**
-  - `cd omc/src/leveldb`
+  - `cd Omnicoin/src/leveldb`
   - `chmod +x build_*`
   - `make`
   - `make libleveldb.a libmemenv.a`
