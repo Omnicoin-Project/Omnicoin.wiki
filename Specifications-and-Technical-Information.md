@@ -33,4 +33,5 @@ Reward Half: 100010 blocks, or roughly 208 days
 
 _If you want to generate a custom OMC address using vanitygen, use this command:_
 'vanitygen -X 115 oMesh'
-_Replace Mesh with whatever you want at the start of your address._
+
+_(Replace Mesh with whatever you want at the start of your address.)_
