@@ -1,1 +1,8 @@
 Welcome to the Omnicoin wiki!
+
+Sites:
+
+Hackforums official omnicoin thread: http://www.hackforums.net/showthread.php?tid=4133835
+Omnicoin project on Github: https://github.com/Omnicoin-Project
+Official omnicoin website: http://omnicoin.org/
+Official omnicoin block explorer: https://omnicha.in/
