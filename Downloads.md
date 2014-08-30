@@ -8,7 +8,7 @@ Windows
 
 
 Mac
-===
+=====
 [Dropbox Link](https://www.dropbox.com/s/67b5a1d1tu5jfop/OmniCoin-Qt-Mac.dmg)
 
 Linux
