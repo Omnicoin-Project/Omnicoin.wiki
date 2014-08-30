@@ -16,16 +16,13 @@ Omnicoin is an experiment in the creation, implementation, and integration of a 
 Originally created by a member of HackForums.net it's grown beyond that initial ideal and has moved into a wider realm of possibility. 
 With a new launch of version 2 (OMCv2), a new team, and renewed focus Omnicoin promises to gain ground which no other crypto currency has tread.
 
-Check out http://www.omnicoin.org/ for more info.
+##Official Sites:
+- Official Omnicoin site - Check out http://www.omnicoin.org/ for more info.
+- Omnicoin Github project - https://github.com/Omnicoin-Project
+- Official Block explorer: https://omnicha.in/
+- Hackforums Official Omnicoin thread: http://hackforums.net/showthread.php?tid=4133835
 
-Omnicoin Github project: https://github.com/Omnicoin-Project
-
-Block explorer: https://omnicha.in/
-
-Hackforums Official Omnicoin thread: http://hackforums.net/showthread.php?tid=4133835
-
-
-Wiki todo list:
+##Wiki todo list:
 - add method for new service/product submissions
 - Do something with the tutorials on mining, etc
 - add more FAQs
