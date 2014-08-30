@@ -2,7 +2,7 @@ First, head over to the [Downloads Page](https://github.com/Omnicoin-Project/Omn
 
 Run the omnicoin wallet, and wait for the wallet to sync. This may take a while, as your wallet is downloading the entire omnicoin blockchain. The next time you run the wallet, the syncing progress will be much shorter (usually less than a minute) because the blockchain only needs to be fully downloaded once.
 
-Create a new address to receive coins. Click on the "Receive coins" tab and click "New address". Then give it a name (whatever you like). By giving that address to someone, they can send you Omnicoins. 
+Create a new address to receive coins. Click on the "Receive coins" tab and click "New address". Then give it a name (whatever you like). By giving that address to someone, they can send you Omnicoins. You can create as many new addresses as you like. Using a different address each time helps keep you anonymous.
 
 To send someone omnicoins, choose the "Send coins" tab and fill in the information (address of whoever you are sending the coins too, how much and a label for the transaction).
 
