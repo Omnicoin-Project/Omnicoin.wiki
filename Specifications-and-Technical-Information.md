@@ -17,11 +17,11 @@ Reward Half: 100010 blocks, or roughly 208 days
 
 ####RPC Ports: 
 
-RPC - 43555
+**RPC** - 43555
 
-P2P - 43556
+**P2P** - 43556
 
-Testnet - 43557
+**Testnet** - 43557
 
 ####Technical Info:
 
