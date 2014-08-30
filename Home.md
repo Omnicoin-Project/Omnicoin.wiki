@@ -18,7 +18,7 @@ Originally created by a member of HackForums.net it's grown beyond that initial 
 With a new launch of version 2 (OMCv2), a new team, and renewed focus Omnicoin promises to gain ground which no other crypto currency has tread.
 
 ##Official Sites:
-- Official Omnicoin site - Check out http://www.omnicoin.org/ for more info.
+- Official Omnicoin site - http://www.omnicoin.org/
 - Omnicoin Github project - https://github.com/Omnicoin-Project
 - Official Block explorer: https://omnicha.in/
 - Hackforums Official Omnicoin thread: http://hackforums.net/showthread.php?tid=4133835
