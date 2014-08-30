@@ -58,3 +58,5 @@ Wallet Locations
 - **Windows:** %AppData%\Omnicoin (Expanded to C:\Users\Username\AppData\Roaming\Omnicoin Usually)
 - **Mac:** ~/Library/Application Support/Omnicoin/
 - **Linux:** ~/.omnicoin
+
+_It is recommended that you backup your wallet regularly, and store it in a safe place_
