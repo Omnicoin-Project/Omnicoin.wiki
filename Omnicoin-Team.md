@@ -16,7 +16,8 @@ The Omnicoin Team
 - [**Krew**](http://www.hackforums.net/member.php?action=profile&uid=792136)
 - [**Matt**](http://www.hackforums.net/member.php?action=profile&uid=1354902)
 
-###Honorable Mentions (They aren't _technically_ official members of the Omnicoin team, but still have my love and adoration.)
+###Honorable Mentions
+(They aren't _technically_ official members of the Omnicoin team, but still have my love and adoration.)
 - [**Alex™**](http://www.hackforums.net/member.php?action=profile&uid=472126) - Excellent wallet good Sir!
 - [**Sh1eld**](http://www.hackforums.net/member.php?action=profile&uid=608523) - A little bit of everything. 
 - [**microsfot**](http://www.hackforums.net/member.php?action=profile&uid=2165859) - Thanks for the Mac Binary!
