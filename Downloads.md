@@ -33,4 +33,4 @@ _Instructions for compiling on Linux:_
   - `strip ./OmniCoind`
   - `sudo cp ./OmniCoind /usr/bin/OmniCoind`
 
-_Thanks to [Xenon](http://www.hackforums.net/member.php?action=profile&uid=1787706) and [Crypto Miner](http://www.hackforums.net/member.php?action=profile&uid=1302310)_
+_Thanks to [Xen0n](http://www.hackforums.net/member.php?action=profile&uid=1787706) and [Crypto Miner](http://www.hackforums.net/member.php?action=profile&uid=1302310)_
