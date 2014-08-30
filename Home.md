@@ -21,3 +21,8 @@ Omnicoin Github project: https://github.com/Omnicoin-Project
 Block explorer: https://omnicha.in/
 
 Hackforums Official Omnicoin thread: http://hackforums.net/showthread.php?tid=4133835
+
+
+Wiki todo list:
+- fix current pages
+- add method for new service/product submissions
