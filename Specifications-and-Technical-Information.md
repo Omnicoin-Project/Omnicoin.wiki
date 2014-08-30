@@ -1,4 +1,5 @@
 Specifications:
+===============
 
 Name: OmniCoin (OMC)
 
