@@ -32,3 +32,5 @@ _Instructions for compiling on Linux:_
   - `make -f makefile.unix USE_UPNP=-`
   - `strip ./OmniCoind`
   - `sudo cp ./OmniCoind /usr/bin/OmniCoind`
+
+_Thanks to [Xenon](http://www.hackforums.net/member.php?action=profile&uid=1787706) and [Crypto Miner](http://www.hackforums.net/member.php?action=profile&uid=1302310)_
