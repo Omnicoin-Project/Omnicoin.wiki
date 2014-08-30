@@ -20,11 +20,13 @@ _Yes, two /UNREGISTER commands is indeed correct. (Thanks Cryptic™ for the tip
 
 - **Fix 4:** You may have the wrong version of Omnicoin. Aurora's version was a nice start, but we've since nuked everything, so all old Omnicoins, and the entire blockchain is incompatible with the new version (Basically, if you downloaded it before April 5th, 2014, it's the wrong version). Either redownload it from this thread, or from the Omnicoin Website, and repeat the data directory nuking from the previous fix, run the new binary, and go from there. That should fix it all up. 
 
+
 ##What's an Omnicoin worth?
 
 Head on over to AllCrypt's OMC Market, and check it out. You can find the latest exchange rate between OMC and BTC there, and then you can convert the bitcoin value to USD if you wish.
 
-Omnicha.in also has the Omnicoin value on the [stats page](https://omnicha.in/stats)
+Omnicha.in also has the Omnicoin value on the [stats page](https://omnicha.in/stats), and an [exchange rate chart](https://omnicha.in/charts/#price)
+
 
 ##My wallet's constantly out of sync. What do I do?
 
