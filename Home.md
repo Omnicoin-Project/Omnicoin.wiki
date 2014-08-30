@@ -29,3 +29,5 @@ Wiki todo list:
 - add method for new service/product submissions
 - Do something with the tutorials on mining, etc
 - add more FAQs
+
+_Wiki created by MeshCollider_
