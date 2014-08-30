@@ -1,16 +1,6 @@
 Services and Products
 ====================
 
-##Table of Contents
-* [Pools](#pools)
-* [Faucets](#faucets)
-* [Wallets and Merchant Tools](#wallets-and-merchant-tools)
-* [Products](#products)
-* [Services](#services)
-* [Exchanges](#exchanges)
-* [Tools](#tools)
-* [Miscellaneous](#miscellaneous)
-
 ##Products
 * [OMC Award](http://www.hackforums.net/myawards.php?awid=75) - A HF Award for 10,000 OMC.
 * [3p1c](http://www.hackforums.net/go3p1c.php) - A new usergroup for HF members to get. 
