@@ -13,7 +13,7 @@ Mac
 
 Linux
 =====
-Download the source from the Omnicoin github repository, and compile:
+You must manually compile the Omnicoin source code for linux:
 
 1. **Install Git** We'll be using Git to download the source code.
   - `sudo apt-get update`
