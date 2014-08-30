@@ -34,3 +34,17 @@ _Instructions for compiling on Linux:_
   - `sudo cp ./OmniCoind /usr/bin/OmniCoind`
 
 _Thanks to [Xen0n](http://www.hackforums.net/member.php?action=profile&uid=1787706) and [Crypto Miner](http://www.hackforums.net/member.php?action=profile&uid=1302310)_
+
+Configuration File
+==================
+```
+rpcuser=OmnicoinUserNameChangeMePls
+rpcpassword=PaSswordDON'tKEePThisAsThis
+addnode=192.99.42.164
+addnode=192.99.42.206
+addnode=192.99.42.238
+addnode=204.44.122.123
+rpcport=43555
+server=1
+daemon=1
+```
