@@ -5,12 +5,13 @@
 </div>
 
 ##Table of Contents
+* [Getting Started](https://github.com/Omnicoin-Project/Omnicoin/wiki/Getting-Started)
+* [Downloads](https://github.com/Omnicoin-Project/Omnicoin/wiki/Downloads)
 * [Services and Products](https://github.com/Omnicoin-Project/Omnicoin/wiki/Services-and-Products)
 * [Pools, Faucets and Online-Wallets](https://github.com/Omnicoin-Project/Omnicoin/wiki/Pools,-Faucets-and-Online-Wallets)
-* [Downloads](https://github.com/Omnicoin-Project/Omnicoin/wiki/Downloads)
-* [Omnicoin Team](https://github.com/Omnicoin-Project/Omnicoin/wiki/Omnicoin-Team)
 * [Frequently Asked Questions](https://github.com/Omnicoin-Project/Omnicoin/wiki/FAQ)
 * [Technical information](https://github.com/Omnicoin-Project/Omnicoin/wiki/Specifications-and-Technical-Information)
+* [Omnicoin Team](https://github.com/Omnicoin-Project/Omnicoin/wiki/Omnicoin-Team)
 
 ##About Omnicoin
 Omnicoin was released in April 2014. It is based on Bellscoin which is forked from litecoin. It is a secure, instant, digital currency.
