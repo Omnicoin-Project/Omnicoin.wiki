@@ -52,3 +52,11 @@ rpcport=43555
 server=1
 daemon=1
 ```
+
+Wallet Locations
+================
+Windows: %AppData%\Omnicoin (Expanded to C:\Users\Username\AppData\Roaming\Omnicoin Usually)
+
+Mac: ~/Library/Application Support/Omnicoin/
+
+Linux: ~/.omnicoin
