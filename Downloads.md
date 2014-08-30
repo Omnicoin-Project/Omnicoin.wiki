@@ -20,7 +20,7 @@ Download the source from the Omnicoin github repository, and compile:
   - `sudo apt-get install build-essential libglib2.0-dev libglibmm-2.4-dev libboost-all-dev libdb++-dev autoconf automake ncurses-dev git ca-certificates libdb++-dev`
 
 2. **Clone (aka download) OmniCoin**
-  - `git clone https://github.com/omnicoinsource/Omnicoin.git omc`
+  - `git clone https://github.com/Omnicoin-Project/Omnicoin.git`
 
 3. **Enter the leveldb directory to perform a fix**
   - `cd omc/src/leveldb`
