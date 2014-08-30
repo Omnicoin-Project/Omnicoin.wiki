@@ -1,5 +1,8 @@
 Welcome to the Omnicoin wiki!
 
+##Table of Contents
+* [Services and Products](https://github.com/Omnicoin-Project/Omnicoin/wiki/Service-List)
+
 _Sites:_
 
 Hackforums official omnicoin thread: http://www.hackforums.net/showthread.php?tid=4133835
