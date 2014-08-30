@@ -17,13 +17,13 @@ The Omnicoin Team
 - [**Matt**](http://www.hackforums.net/member.php?action=profile&uid=1354902)
 
 ###Honorable Mentions (They aren't _technically_ official members of the Omnicoin team, but still have my love and adoration.)
-[**Alex™**](http://www.hackforums.net/member.php?action=profile&uid=472126) - Excellent wallet good Sir!
-[**Sh1eld**](http://www.hackforums.net/member.php?action=profile&uid=608523) - A little bit of everything. 
-[**microsfot**](http://www.hackforums.net/member.php?action=profile&uid=2165859) - Thanks for the Mac Binary!
-[**Linux.**](http://www.hackforums.net/member.php?action=profile&uid=871177) - Multiple services on OMC-Pay.com :) And I have his former username ;)
-[**TheOpenBox**](http://www.hackforums.net/member.php?action=profile&uid=1021780) - Thanks for the OMC Logo :)
-[**Orgy**](http://www.hackforums.net/member.php?action=profile&uid=182754) - Despite your Double Asswipe award, you've been very helpful.
-[**Aurora**](http://www.hackforums.net/member.php?action=profile&uid=888979) - You were the spark that started the Omnicoin wildfire. Thank you for V1!
-[**Abraham Lincoln**](http://www.hackforums.net/member.php?action=profile&uid=1256441) - You've done so many good things.
-[**ӍeshCollider**](http://www.hackforums.net/member.php?action=profile&uid=2015410) - Your work on Omnicoinj has set us forward immensely.
+- [**Alex™**](http://www.hackforums.net/member.php?action=profile&uid=472126) - Excellent wallet good Sir!
+- [**Sh1eld**](http://www.hackforums.net/member.php?action=profile&uid=608523) - A little bit of everything. 
+- [**microsfot**](http://www.hackforums.net/member.php?action=profile&uid=2165859) - Thanks for the Mac Binary!
+- [**Linux.**](http://www.hackforums.net/member.php?action=profile&uid=871177) - Multiple services on OMC-Pay.com :) And I have his former username ;)
+- [**TheOpenBox**](http://www.hackforums.net/member.php?action=profile&uid=1021780) - Thanks for the OMC Logo :)
+- [**Orgy**](http://www.hackforums.net/member.php?action=profile&uid=182754) - Despite your Double Asswipe award, you've been very helpful.
+- [**Aurora**](http://www.hackforums.net/member.php?action=profile&uid=888979) - You were the spark that started the Omnicoin wildfire. Thank you for V1!
+- [**Abraham Lincoln**](http://www.hackforums.net/member.php?action=profile&uid=1256441) - You've done so many good things.
+- [**ӍeshCollider**](http://www.hackforums.net/member.php?action=profile&uid=2015410) - Your work on Omnicoinj has set us forward immensely.
 And many more!
