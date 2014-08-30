@@ -22,7 +22,9 @@ _Yes, two /UNREGISTER commands is indeed correct. (Thanks Cryptic™ for the tip
 
 ##What's an Omnicoin worth?
 
-Head on over to AllCrypt's OMC Market, and check it out. 
+Head on over to AllCrypt's OMC Market, and check it out. You can find the latest exchange rate between OMC and BTC there, and then you can convert the bitcoin value to USD if you wish.
+
+Omnicha.in also has the Omnicoin value on the [stats page](https://omnicha.in/stats)
 
 ##My wallet's constantly out of sync. What do I do?
 
