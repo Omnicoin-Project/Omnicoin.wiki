@@ -9,12 +9,12 @@ The Omnicoin Team
 - [**Omniscient**](http://www.hackforums.net/member.php?action=profile&uid=) - Omnicoin Managing Agent. The Liaison between HackForums and the outside world. 
 
 ###Pool Team:
-(http://www.hackforums.net/member.php?action=profile&uid=1787706]**Xen0n**
-(http://www.hackforums.net/member.php?action=profile&uid=1439038]**Doctor Blue**
-(http://www.hackforums.net/member.php?action=profile&uid=580684]**RDCA**
-(http://www.hackforums.net/member.php?action=profile&uid=1964831]**Magicmann**
-(http://www.hackforums.net/member.php?action=profile&uid=792136]**Krew**
-(http://www.hackforums.net/member.php?action=profile&uid=1354902]**Matt**
+- [**Xen0n**](http://www.hackforums.net/member.php?action=profile&uid=1787706)
+- [**Doctor Blue**](http://www.hackforums.net/member.php?action=profile&uid=1439038)
+- [**RDCA**](http://www.hackforums.net/member.php?action=profile&uid=580684)
+- [**Magicmann**](http://www.hackforums.net/member.php?action=profile&uid=1964831)
+- [**Krew**](http://www.hackforums.net/member.php?action=profile&uid=792136)
+- [**Matt**](http://www.hackforums.net/member.php?action=profile&uid=1354902)
 
 ###Honorable Mentions: (They aren't _technically_ official members of the Omnicoin team, but still have my love and adoration.)
 (http://www.hackforums.net/member.php?action=profile&uid=472126]**Alex™** - Excellent wallet good Sir!
