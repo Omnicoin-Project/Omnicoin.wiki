@@ -1,6 +1,6 @@
 Welcome to the Omnicoin wiki!
 
-Sites:
+_Sites:_
 
 Hackforums official omnicoin thread: http://www.hackforums.net/showthread.php?tid=4133835
 
