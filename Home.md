@@ -1,5 +1,5 @@
 <div align="center">
-<h1>Welcome to the official Omnicoin Wiki</h1>
+<h1>Welcome to the Omnicoin Wiki</h1>
 
 <img src="http://s27.postimg.org/5o7jqu103/omc.png" />
 </div>
