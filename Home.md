@@ -27,5 +27,3 @@ Head over to the [getting started](https://github.com/Omnicoin-Project/Omnicoin/
 - [Omnicoin Github project](https://github.com/Omnicoin-Project)
 - [Official Block explorer](https://omnicha.in/)
 - [Hackforums Official Omnicoin thread](http://hackforums.net/showthread.php?tid=4133835)
-
-_Wiki created by MeshCollider_
