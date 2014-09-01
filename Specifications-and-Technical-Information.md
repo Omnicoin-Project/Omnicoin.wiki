@@ -17,9 +17,9 @@ Reward Half: 100010 blocks, or roughly 208 days
 
 ###Ports: 
 
-**RPC** - default: 43555 or testnet: 33812 (4873, 14873) 
+**RPC** - default: 4873 or testnet: 14873
 
-**P2P** - default: 43556 or testnet: 33813 (4872, 14872) 
+**P2P** - default: 4872 or testnet: 14872
 
 
 ###Technical Info:
