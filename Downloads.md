@@ -50,7 +50,7 @@ addnode=192.99.42.164
 addnode=192.99.42.206
 addnode=192.99.42.238
 addnode=204.44.122.123
-rpcport=43555
+rpcport=4873
 server=1
 daemon=1
 ```
