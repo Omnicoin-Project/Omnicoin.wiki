@@ -7,6 +7,7 @@ The Omnicoin Team
 - [**Xen0n**](http://www.hackforums.net/member.php?action=profile&uid=1787706) - Omnicoin Website Manager. Makes the internet go round.
 - [**Magicmann**](http://www.hackforums.net/member.php?action=profile&uid=1964831) - Omnicoin Community Manager. Helps me make you happier.
 - [**Omniscient**](http://www.hackforums.net/member.php?action=profile&uid=) - Omnicoin Managing Agent. The Liaison between HackForums and the outside world. 
+- [**ӍeshCollider**](http://www.hackforums.net/member.php?action=profile&uid=2015410) - Omnicoin Developer. Helps advance the development of Omnicoin.
 
 ###Pool Team:
 - [**Xen0n**](http://www.hackforums.net/member.php?action=profile&uid=1787706)
