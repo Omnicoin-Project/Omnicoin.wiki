@@ -1,10 +1,6 @@
 Pools, Faucets and Online Wallets
 =================================
 
-##Other Sites
-* [OMC-Live](http://omc-live.com/?page=coin#)
-* [OMC Rates](http://omc-rates.com/)
-
 ##Pools
 * [Blue's Pool](http://pool.omnicoin.cc) - Doctor Blue's mining pool.
 * [MineOmni.pw](http://www.mineomni.pw/) - Krew & Matt's Omnicoin Pool
@@ -15,6 +11,7 @@ Pools, Faucets and Online Wallets
 ##Wallets and Merchant Tools
 * [OMC Ticker](http://omc.ub3r.org/) - A price page similar in function to Preev's. 
 * [OMC-Rates](http://omc-rates.com/) - OMC Rate Ticker.
+* [OMC-Live](http://omc-live.com/?page=coin#)
 * [Xerotic's Escrow Service](http://www.hackforums.net/showthread.php?tid=4209333) - An escrow service for the "big 3" cryptocurrencies. (BTC, LTC & OMC)
 
 ##Quick pool mining tutorial
