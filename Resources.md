@@ -1,0 +1,1 @@
+This will be updated with all omnicoin imagery and resources
