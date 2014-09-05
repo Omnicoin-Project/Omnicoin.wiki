@@ -18,4 +18,5 @@ Omnicoin-qt Splash Screen - http://i.imgur.com/ikxGcIw.png
 
 Omnicoin Character - Ø - (U+00D8)
 
-Old Logo - http://i.imgur.com/Jmyyg5V.png
+Old logo - http://i.imgur.com/Jmyyg5V.png
+Alternative logo - http://i.imgur.com/WCHARED.png
