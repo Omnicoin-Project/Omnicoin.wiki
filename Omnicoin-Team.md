@@ -25,10 +25,8 @@ The Omnicoin Team
 - [**TheOpenBox**](http://www.hackforums.net/member.php?action=profile&uid=1021780) - Thanks for the OMC Logo :)
 - [**Orgy**](http://www.hackforums.net/member.php?action=profile&uid=182754) - Despite your Double Asswipe award, you've been very helpful.
 - [**Aurora**](http://www.hackforums.net/member.php?action=profile&uid=888979) - You were the spark that started the Omnicoin wildfire. Thank you for V1!
-- [**Abraham Lincoln**](http://www.hackforums.net/member.php?action=profile&uid=1256441) - You've done so many good things.
-- [**ӍeshCollider**](http://www.hackforums.net/member.php?action=profile&uid=2015410) - Your work on Omnicoinj and the android wallet has set us forward immensely.
 - [**Magicmann**](http://www.hackforums.net/member.php?action=profile&uid=1964831) - Thank you for your help with omnicoin.
 - [**Xen0n**](http://www.hackforums.net/member.php?action=profile&uid=1787706) - Thank you for your help with omnicoin, and your amazing website
-- [**Cryptic™**]() for providing us with equipment support
+- [**Cryptic™**](http://www.hackforums.net/member.php?action=profile&uid=716331) for providing us with equipment support
 - **Antarctica**, **Cyber CEO**, [**Dribbles**](http://www.hackforums.net/member.php?action=profile&uid=596861), and many others for helping make this coin into something great. 
 - And many more!
