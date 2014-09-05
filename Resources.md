@@ -17,4 +17,6 @@ Seperator - http://i.imgur.com/hzJ0r4Q.png
 Omnicoin-qt Splash Screen - http://i.imgur.com/ikxGcIw.png
 
 Omnicoin Character - (U+2D41) 
-![character](http://www.fileformat.info/info/unicode/char/2d41/tifinagh_letter_berber_academy_yah.png)
+![character](http://i.imgur.com/aUzMXep.png)
+
+Old Logo - ![Old OMC Logo](http://i.imgur.com/Jmyyg5V)
