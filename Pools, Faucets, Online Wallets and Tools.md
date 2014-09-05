@@ -1,6 +1,3 @@
-Pools, Faucets and Online Wallets
-=================================
-
 ##Other Sites
 * [OMC-Live](http://omc-live.com/?page=coin#)
 * [OMC Rates](http://omc-rates.com/)
