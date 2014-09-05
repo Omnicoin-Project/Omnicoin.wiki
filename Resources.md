@@ -1,6 +1,8 @@
 Omnicoin resources
 =================
 
+<div align="center"><img src="http://i.imgur.com/p9swAxG.png" /></div>
+
 ##Omnicoin Logo
 - 900 x 900 - http://i.imgur.com/6HfZzqh.png
 - 512 x 512 - http://i.imgur.com/KF3Qv2y.png
