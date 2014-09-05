@@ -5,7 +5,7 @@ Pools, Faucets and Online Wallets
 * [OMC-Live](http://omc-live.com/?page=coin#)
 
 ##Pools
-* [Blue's Official Pool](http://pool.omnicoin.cc) - Doctor Blue's mining pool.
+* [Blue's Pool](http://pool.omnicoin.cc) - Doctor Blue's mining pool.
 * [MineOmni.pw](http://www.mineomni.pw/) - Krew & Matt's Omnicoin Pool
 
 ##Faucets
