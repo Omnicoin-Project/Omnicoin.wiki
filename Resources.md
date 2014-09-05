@@ -16,7 +16,6 @@ Seperator - http://i.imgur.com/hzJ0r4Q.png
 
 Omnicoin-qt Splash Screen - http://i.imgur.com/ikxGcIw.png
 
-Omnicoin Character - (U+2D41) 
-![character](http://i.imgur.com/aUzMXep.png)
+Omnicoin Character - (U+2D41) (http://i.imgur.com/aUzMXep.png)
 
 Old Logo - http://i.imgur.com/Jmyyg5V.png
