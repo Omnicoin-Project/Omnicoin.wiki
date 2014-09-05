@@ -28,5 +28,5 @@ The Omnicoin Team
 - [**Magicmann**](http://www.hackforums.net/member.php?action=profile&uid=1964831) - Thank you for your help with omnicoin.
 - [**Xen0n**](http://www.hackforums.net/member.php?action=profile&uid=1787706) - Thank you for your help with omnicoin, and your amazing website
 - [**Cryptic™**](http://www.hackforums.net/member.php?action=profile&uid=716331) for providing us with equipment support
-- **Antarctica**, **Cyber CEO**, [**Dribbles**](http://www.hackforums.net/member.php?action=profile&uid=596861), and many others for helping make this coin into something great. 
+- **Antarctica**, [**Cyber CEO**](http://www.hackforums.net/member.php?action=profile&uid=1287489), [**Dribbles**](http://www.hackforums.net/member.php?action=profile&uid=596861), and many others for helping make this coin into something great. 
 - And many more!
