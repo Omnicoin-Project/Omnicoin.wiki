@@ -1,8 +1,9 @@
 Pools, Faucets and Online Wallets
 =================================
 
-##Statistics Site
+##Other Sites
 * [OMC-Live](http://omc-live.com/?page=coin#)
+* [OMC Rates](http://omc-rates.com/)
 
 ##Pools
 * [Blue's Pool](http://pool.omnicoin.cc) - Doctor Blue's mining pool.
