@@ -19,4 +19,4 @@ Omnicoin-qt Splash Screen - http://i.imgur.com/ikxGcIw.png
 Omnicoin Character - (U+2D41) 
 ![character](http://i.imgur.com/aUzMXep.png)
 
-Old Logo - ![Old OMC Logo](http://i.imgur.com/Jmyyg5V)
+Old Logo - ![Old OMC Logo](http://i.imgur.com/Jmyyg5V.png)
