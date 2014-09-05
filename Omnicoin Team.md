@@ -28,5 +28,7 @@ The Omnicoin Team
 - [**Abraham Lincoln**](http://www.hackforums.net/member.php?action=profile&uid=1256441) - You've done so many good things.
 - [**ӍeshCollider**](http://www.hackforums.net/member.php?action=profile&uid=2015410) - Your work on Omnicoinj and the android wallet has set us forward immensely.
 - [**Magicmann**](http://www.hackforums.net/member.php?action=profile&uid=1964831) - Thank you for your help with omnicoin.
-- [**Xen0n**](http://www.hackforums.net/member.php?action=profile&uid=1787706) - Thank you for your help with omnicoin, and your website management.
+- [**Xen0n**](http://www.hackforums.net/member.php?action=profile&uid=1787706) - Thank you for your help with omnicoin, and your amazing website
+- [Cryptic™]() for providing us with equipment support
+- Antarctica, Cyber CEO, Dribbles, and many others for helping make this coin into something great. 
 - And many more!
