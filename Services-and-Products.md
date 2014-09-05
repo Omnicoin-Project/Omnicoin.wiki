@@ -117,7 +117,6 @@ Services and Products
 
 ##Miscellaneous
 * [Omnicoin Dynamic Image](http://www.hackforums.net/showthread.php?tid=4200289) - Dynamic stats on OMC. (Do not use this on HF, since dynamic images aren't allowed in sigs)
-* [OMC-Live](http://omc-live.com/) - A live updating page of prices and pool stats.
 * [OMC Price Tray Widget](http://www.hackforums.net/showthread.php?tid=4207121) - A widget that'll stay in your Windows tray and keep you updated on the OMC value. 
 * [OCL Vanity Gen GUI](http://www.hackforums.net/showthread.php?tid=4303153) - A GUI interface for Vanity Gen, used for creating custom addresses. Has support for OMC. 
 * [OmnicoinExchange.com](http://www.hackforums.net/showthread.php?tid=4155909) - yugurt picked up this domain and is auctioning it off.
