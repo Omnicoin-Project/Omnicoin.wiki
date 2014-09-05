@@ -1,12 +1,12 @@
 Omnicoin resources
 =================
 
-![OMC Logo 512x512](http://i.imgur.com/KF3Qv2y.png)
+##Omnicoin Logo
+- 900 x 900 - http://i.imgur.com/6HfZzqh.png
+- 512 x 512 - http://i.imgur.com/KF3Qv2y.png
+- 254 x 154 - http://i.imgur.com/p9swAxG.png
 
-![OMC Logo 254x254](http://i.imgur.com/p9swAxG.png)
-
-![OMC Logo 900x900](http://i.imgur.com/6HfZzqh.png)
-
+Seperator - http://i.imgur.com/hzJ0r4Q.png
 ![OMC Seperator](http://i.imgur.com/hzJ0r4Q.png)
 
-![OMC-qt Splash Screen](http://i.imgur.com/ikxGcIw.png)
+Omnicoin-qt Splash Screen - http://i.imgur.com/ikxGcIw.png
