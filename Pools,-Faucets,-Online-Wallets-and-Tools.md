@@ -1,6 +1,10 @@
 Pools, Faucets and Online Wallets
 =================================
 
+##Other Sites
+* [OMC-Live](http://omc-live.com/?page=coin#)
+* [OMC Rates](http://omc-rates.com/)
+
 ##Pools
 * [Blue's Pool](http://pool.omnicoin.cc) - Doctor Blue's mining pool.
 * [MineOmni.pw](http://www.mineomni.pw/) - Krew & Matt's Omnicoin Pool
@@ -8,11 +12,11 @@ Pools, Faucets and Online Wallets
 ##Faucets
 * [GPT Now](http://gptnow.com/) - Site with ways to earn, and an option to cash out in OMC.
 
-##Wallets and Merchant Tools
-* [OMC Ticker](http://omc.ub3r.org/) - A price page similar in function to Preev's. 
-* [OMC-Rates](http://omc-rates.com/) - OMC Rate Ticker.
-* [OMC-Live](http://omc-live.com/?page=coin#)
-* [Xerotic's Escrow Service](http://www.hackforums.net/showthread.php?tid=4209333) - An escrow service for the "big 3" cryptocurrencies. (BTC, LTC & OMC)
+##Tools
+* [Omnicoin Mining Calculator](http://omccalc.herokuapp.com/) - A calculator to determine how much you might earn in a given timeframe.
+* [Omnicha.in](http://omnicha.in/) - Awesome block explorer.
+* [OMC-Live](http://omc-live.com/) - A live updating page of prices and pool stats.
+* [OMC-Rates](http://omc-rates.com/) - A live updating Omnicoin price page.
 
 ##Quick pool mining tutorial
 1. **Choose a pool and create an account**
