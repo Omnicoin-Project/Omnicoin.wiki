@@ -1,8 +1,13 @@
 Windows
 =======
-[Dropbox Link](https://db.tt/Ctevc9xb)
+[Dropbox Link](https://www.dropbox.com/s/jrmj7fnk5b6wswd/Omnicoin_v2_QT_win.zip?dl=1)
 
-[Mediafire Link](http://www.mediafire.com/download/skj1rlih3esf2ey/windows.zip)
+[Mediafire Link](https://www.mediafire.com/?ewny187ih73m8mh)
+
+
+[Old dropbox link](https://db.tt/Ctevc9xb)
+
+[Old Mediafire Link](http://www.mediafire.com/download/skj1rlih3esf2ey/windows.zip)
 
 [Mirror 1](http://omnicoin.cc/Omnicoin_v2_QT_win.zip)
 
