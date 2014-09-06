@@ -10,7 +10,7 @@ Omnicoin resources
 
 ![OMC Seperator](http://i.imgur.com/aRlEcOu.png)
 
-Seperator - http://i.imgur.com/aRlEcOu.png
+Seperator - http://i.imgur.com/aRlEcOu.png / http://i.imgur.com/GUZ4akr.png
 
 ![OMC Seperator](http://i.imgur.com/aRlEcOu.png)
 
