@@ -29,6 +29,7 @@ _Instructions for compiling on Linux:_
   - `make libleveldb.a libmemenv.a`
 
 4. **Possibly successfully build it**
+  - `cd ./`
   - `make -f makefile.unix USE_UPNP=-`
   - `strip ./OmniCoind`
   - `sudo cp ./OmniCoind /usr/bin/OmniCoind`
