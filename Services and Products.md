@@ -114,15 +114,3 @@ Services and Products
 * [~HF~'s OMC Exchange](http://www.hackforums.net/showthread.php?tid=4167867)
 * [xerox™'s OMC Exchange](http://www.hackforums.net/showthread.php?tid=4215687)
 * [Ombra's OMC Exchange](http://www.hackforums.net/showthread.php?tid=4215854)
-
-##Miscellaneous
-* [Omnicoin Dynamic Image](http://www.hackforums.net/showthread.php?tid=4200289) - Dynamic stats on OMC. (Do not use this on HF, since dynamic images aren't allowed in sigs)
-* [OMC Price Tray Widget](http://www.hackforums.net/showthread.php?tid=4207121) - A widget that'll stay in your Windows tray and keep you updated on the OMC value. 
-* [OCL Vanity Gen GUI](http://www.hackforums.net/showthread.php?tid=4303153) - A GUI interface for Vanity Gen, used for creating custom addresses. Has support for OMC. 
-* [OmnicoinExchange.com](http://www.hackforums.net/showthread.php?tid=4155909) - yugurt picked up this domain and is auctioning it off.
-* [OMC-e.com](http://www.hackforums.net/showthread.php?tid=4157491) - A domain for sale. 
-* [20 OMC Contest](http://www.hackforums.net/showthread.php?tid=4159567) - Wear a sig, have a chance to win 20 OMC :)
-* [King's OMC Giveaway](http://www.hackforums.net/showthread.php?tid=4172076) - Giving away OMC
-* [OMC Market Skype Chat](http://www.hackforums.net/showthread.php?tid=4175616) - A market skype chat for all.
-* [Unite's Easter OMC Giveaway](http://www.hackforums.net/showthread.php?tid=4180176) - Unite's Easter giveaway.
-* [Omnicoin Graphics Resources Compiled by VirusTotal](http://www.hackforums.net/showthread.php?tid=4212625) - A collection of Omnicoin graphics.
