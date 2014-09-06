@@ -4,7 +4,7 @@ Windows
 
 [Mediafire Link](http://www.mediafire.com/download/skj1rlih3esf2ey/windows.zip)
 
-[Mirrow 1](http://omnicoin.cc/Omnicoin_v2_QT_win.zip)
+[Mirror 1](http://omnicoin.cc/Omnicoin_v2_QT_win.zip)
 
 
 Mac
