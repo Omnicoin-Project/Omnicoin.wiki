@@ -20,3 +20,5 @@ Omnicoin Character - Ø - (U+00D8)
 
 Old logo - http://i.imgur.com/Jmyyg5V.png
 Alternative logo - http://i.imgur.com/WCHARED.png
+
+The OMC team todo list: http://pastebin.com/c1sWvLR7
