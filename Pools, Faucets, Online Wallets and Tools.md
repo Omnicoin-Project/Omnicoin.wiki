@@ -42,3 +42,6 @@
 7. **Run run.bat**
 
 _Thanks to ['Snorlax](http://www.hackforums.net/member.php?action=profile&uid=44755) for the mining tutorial_
+
+##Under development
+* [OMC Online wallet](http://www.hackforums.net/showthread.php?tid=4434541) by [Zettabit](http://www.hackforums.net/member.php?action=profile&uid=1972967)
