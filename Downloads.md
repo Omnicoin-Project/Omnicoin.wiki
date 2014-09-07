@@ -1,4 +1,4 @@
-# Download and installation instructions
+# Instructions
 ## Windows
 ### 1. Download Omnicoin
 Omnicoin for Windows comes packaged as a zip file. At the moment, we only offer the full QT client for the wallet on Windows, and not the standalone daemon (omnicoind).
