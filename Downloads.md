@@ -30,7 +30,7 @@ Next you will need to download the source code. When working with git repositori
 
     git clone https://github.com/Omnicoin-Project/Omnicoin.git
 
-### 4. Build the daemon
+### 3. Build the daemon
 Enter the directory we just downloaded the source code to using `cd`.
 
     cd Omnicoin
