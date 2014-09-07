@@ -30,5 +30,3 @@ The Omnicoin Team
 - [**Cryptic™**](http://www.hackforums.net/member.php?action=profile&uid=716331) for providing us with equipment support
 - **Antarctica**, [**Cyber CEO**](http://www.hackforums.net/member.php?action=profile&uid=1287489), [**Dribbles**](http://www.hackforums.net/member.php?action=profile&uid=596861), and many others for helping make this coin into something great. 
 - And many more!
-
-The OMC team todo list: http://pastebin.com/c1sWvLR7
