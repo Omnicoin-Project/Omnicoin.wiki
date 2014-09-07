@@ -11,6 +11,7 @@
 * [Pools, Faucets, Online-Wallets and Tools](https://github.com/Omnicoin-Project/Omnicoin/wiki/Pools,-Faucets,-Online-Wallets-and-Tools)
 * [Frequently Asked Questions](https://github.com/Omnicoin-Project/Omnicoin/wiki/FAQ)
 * [Technical information](https://github.com/Omnicoin-Project/Omnicoin/wiki/Specifications-and-Technical-Information)
+* [Getting started with mining](https://github.com/Omnicoin-Project/Omnicoin/wiki/Getting-Started-with-Mining)
 * [Omnicoin Team](https://github.com/Omnicoin-Project/Omnicoin/wiki/Omnicoin-Team)
 * [Resources](https://github.com/Omnicoin-Project/Omnicoin/wiki/Resources)
 
