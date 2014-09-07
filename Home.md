@@ -27,4 +27,4 @@ Head over to the [getting started](https://github.com/Omnicoin-Project/Omnicoin/
 - [Official Omnicoin site](http://www.omnicoin.org/)
 - [Omnicoin Github project](https://github.com/Omnicoin-Project)
 - [Official Block explorer](https://omnicha.in/)
-- [Hackforums Official Omnicoin thread](http://hackforums.net/showthread.php?tid=4133835)
+- [Hackforums Official Omnicoin thread](http://www.hackforums.net/showthread.php?tid=4431541)
