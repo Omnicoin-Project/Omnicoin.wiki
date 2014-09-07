@@ -7,14 +7,6 @@ The Omnicoin Team
 - [**Abraham Lincoln**](http://www.hackforums.net/member.php?action=profile&uid=1256441)
 - [**Omniscient**](http://www.hackforums.net/member.php?action=profile&uid=)
 
-###Pool Team:
-- [**Xen0n**](http://www.hackforums.net/member.php?action=profile&uid=1787706)
-- [**Doctor Blue**](http://www.hackforums.net/member.php?action=profile&uid=1439038)
-- [**RDCA**](http://www.hackforums.net/member.php?action=profile&uid=580684)
-- [**Magicmann**](http://www.hackforums.net/member.php?action=profile&uid=1964831)
-- [**Krew**](http://www.hackforums.net/member.php?action=profile&uid=792136)
-- [**Matt**](http://www.hackforums.net/member.php?action=profile&uid=1354902)
-
 ###Honorable Mentions
 (These aren't _technically_ official members of the Omnicoin team, but have helped OMC in a big way)
 - [**Crypto Miner**](http://www.hackforums.net/member.php?action=profile&uid=1302310) - The lead coder of OMC v2! Your work on omnicoin has been amazing.
@@ -29,4 +21,5 @@ The Omnicoin Team
 - [**Xen0n**](http://www.hackforums.net/member.php?action=profile&uid=1787706) - Thank you for your help with omnicoin, and your amazing website
 - [**Cryptic™**](http://www.hackforums.net/member.php?action=profile&uid=716331) for providing us with equipment support
 - **Antarctica**, [**Cyber CEO**](http://www.hackforums.net/member.php?action=profile&uid=1287489), [**Dribbles**](http://www.hackforums.net/member.php?action=profile&uid=596861), and many others for helping make this coin into something great. 
+- The Pool Team consisting of [**Xen0n**](http://www.hackforums.net/member.php?action=profile&uid=1787706), [**Doctor Blue**](http://www.hackforums.net/member.php?action=profile&uid=1439038), [**RDCA**](http://www.hackforums.net/member.php?action=profile&uid=580684), [**Magicmann**](http://www.hackforums.net/member.php?action=profile&uid=1964831), [**Krew**](http://www.hackforums.net/member.php?action=profile&uid=792136), [**Matt**](http://www.hackforums.net/member.php?action=profile&uid=1354902)
 - And many more!
