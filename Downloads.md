@@ -22,7 +22,7 @@ You can speed up synchronization of the blockchain by adding a couple of the off
 ### 1. Install Dependencies
 The first step is to update your system and then installing the software required by the Omnicoin daemon. You can do so using these simple commands:
 
-    sudo apt-get update
+    sudo apt-get update; sudo apt-get upgrade
     sudo apt-get install build-essential libboost-all-dev libdb++-dev git ca-certificates
 
 ### 2. Clone (download) Omnicoin
