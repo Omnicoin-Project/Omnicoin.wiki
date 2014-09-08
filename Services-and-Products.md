@@ -2,13 +2,12 @@ Services and Products
 ====================
 
 ##Products
-* [OMC Award](http://www.hackforums.net/myawards.php?awid=75) - A HF Award for 10,000 OMC.
+* [OMC Award](http://www.hackforums.net/myawards.php?awid=75) - A HF Award.
 * [3p1c](http://www.hackforums.net/go3p1c.php) - A new usergroup for HF members to get. 
 * [Remix™ SMS Bomber](http://www.hackforums.net/showthread.php?tid=3207034) - A US SMS and Email bomber.
 * [Twitter Attack](http://www.hackforums.net/showthread.php?tid=3921063) - A quick and simple Twitter brute forcer tool.
 * [ArcCode Products](http://www.hackforums.net/forumdisplay.php?fid=306) - All ArcCode Products will accept OMC.
 * [Money Extractor](http://www.hackforums.net/showthread.php?tid=3992342) - A money making ebook. 
-* [Checker3](http://www.hackforums.net/showthread.php?tid=4144234) - An OG name checker.
 * [Ads on Ch0s3N1One1's Website](http://www.hackforums.net/showthread.php?tid=4157102) - Ad placement
 * [JadeJDB](http://www.hackforums.net/showthread.php?tid=4156808) - A Java Drive By
 * [Earnings+](http://www.hackforums.net/showthread.php?tid=4073403) - A revolutionary way to earn
@@ -21,7 +20,6 @@ Services and Products
 * [Income²](http://www.hackforums.net/showthread.php?tid=4151417) - A unique money making method. 
 * [Cardinals' 3 Day Xbox Live Shop](http://www.hackforums.net/showthread.php?tid=4107584) - 3 Day Xbox Live Vouchers in bulk.
 * [Instalike](http://www.hackforums.net/showthread.php?tid=4129691) - Instagram bot.
-* [The Illusionist's OG LoL Name Shop](http://www.hackforums.net/showthread.php?tid=4026948) - Get some OG League names here.
 * [Responsive WHMCS Template](http://www.hackforums.net/showthread.php?tid=4141715) - A clean, responsive template for WHMCS.
 * [Jump Start Earnings](http://www.hackforums.net/showthread.php?tid=4158251) - An ebook by Schizotypal.
 * ["Earn Thousands Per Week"](http://www.hackforums.net/showthread.php?tid=4165973) - CPA-PPL ebook.
@@ -35,16 +33,13 @@ Services and Products
 * [Netflix 4 OMC](http://www.hackforums.net/showthread.php?tid=4176389) - Get Netflix for your OMC.
 * [Rose Red Booter](http://www.hackforums.net/showthread.php?tid=4175592) - Booter accepting OMC.
 * [.edu Emails](http://www.hackforums.net/showthread.php?tid=4178081) - .edu Emails for OMC.
-* ["Earn Bitcoins In Minutes"](http://www.hackforums.net/showthread.php?tid=4185131) - A BTC Earning eBook.
 * [Bitcoin Generator](http://www.hackforums.net/showthread.php?tid=4091864) - An ebook with lots of ways to earn free Bitcoins. 
-* [SparkMoney](http://www.hackforums.net/showthread.php?tid=4187471) - A revolutionary monetizing method. 
 * [xLive Turbo](http://www.hackforums.net/showthread.php?tid=3935778) - A turboer for Xbox Live gamertags. 
 * [Null Miner](http://www.hackforums.net/showthread.php?tid=4088823) - Versatile silent miner.
 * [Null RDP Shop](http://www.hackforums.net/showthread.php?tid=3961347) - RDPs for sale.
 * [Vitani's Mate Signature Space](http://www.hackforums.net/showthread.php?tid=4207535) - Buy the signature space of the famous Vitani's Mate.
 * [MMORPG Money Maker](http://www.hackforums.net/showthread.php?tid=4216763) - Make money from MMORPGs
 * [RATing for the Masses](http://www.hackforums.net/showthread.php?tid=4235299) - A beginner's guide to setting up and spreading a RAT.
-* [Free Redbox Codes](http://www.hackforums.net/showthread.php?tid=4252741) - Codes for free redbox rental nights.
 * [King of Achievements](http://www.hackforums.net/showthread.php?tid=4308238) - Learn how to boost your gamerscore.
 * [Dexter's Signature Space](http://www.hackforums.net/private.php?action=send&uid=2116491) - Get Dexter's sig space for your own.
 
