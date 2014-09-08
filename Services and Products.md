@@ -75,7 +75,7 @@ Services and Products
 * [BigBoss' RAT Mentoring and Setup](http://www.hackforums.net/showthread.php?tid=4217346) - Fast RAT setup and mentoring.
 * [Facebook/Instagram/Twitter/SounCloud/Vine Services](http://www.hackforums.net/showthread.php?tid=4258397)
 * [MeshCollider's Coding Service](http://www.hackforums.net/showthread.php?tid=4372749)
-* * [More services can be found in the OMC exclusives market on HF](http://www.hackforums.net/forumdisplay.php?fid=314)
+* [More services can be found in the OMC exclusives market on HF](http://www.hackforums.net/forumdisplay.php?fid=314)
 
 ##Exchanges
 * [Allcrypt's Omnicoin Market](https://www.allcrypt.com/market?id=672)
