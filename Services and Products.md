@@ -47,20 +47,15 @@ Services and Products
 * [Your Name On A Girl's Body](http://nsfw.hackforums.net/showthread.php?tid=4163659) - +Oblivious will write your name on a girl's body in a picture. 
 * [Fade's Graphics Shop](http://www.hackforums.net/showthread.php?tid=3440550) - Professional Graphics Shop
 * [bitcube & Rafal's Website Dev & Design](http://www.hackforums.net/showthread.php?tid=4057163) - Professional Web Development and Design
-* [Furry~'s Free OMC Vanity Addresses](http://www.hackforums.net/showthread.php?tid=4156214) - Get a customized Omnicoin address for free
 * [HostClub](http://www.hackforums.net/showthread.php?tid=3868655) - Get web hosting for Omnicoin.
 * [fbNotifier](http://www.hackforums.net/showthread.php?tid=4081157) - A Facebook notifications API
 * [Grade A Netflix + Hulu Plus Shop](http://www.hackforums.net/showthread.php?tid=4141991) - Netflix and Hulu Plus accounts with lifetime warranties.
 * [Power SEO](http://www.hackforums.net/showthread.php?tid=3187630) - SEO service to boost your website.
-* [Rocketflix](http://www.hackforums.net/showthread.php?tid=4125489) - Netflix accounts with lifetime warranty.
-* [Rivaled's Twitch.tv Channel Views](http://www.hackforums.net/showthread.php?tid=4152619) - Get views for your Twitch channel. 
 * [#1 OMC Social Media Shop](http://www.hackforums.net/showthread.php?tid=4160867) - Get social media services for OMC. 
 * [Cryptic™'s VPN](http://www.hackforums.net/showthread.php?tid=3288623) - A VPN Service with 22 locations.
 * [OMC Social](http://www.hackforums.net/showthread.php?tid=4163033) - Omnicoin Social Media Services.
-* [Netflix Generator](http://www.hackforums.net/showthread.php?tid=4163848) - All you need to start up a Netflix shop. 
 * [CompleteVPN](http://www.hackforums.net/showthread.php?tid=4086956) - VPN Service.
 * [Supervisor's Services](http://www.hackforums.net/showthread.php?tid=4163940) - A myriad of services from Supervisor. Everything from programming, to marketing help, to virus & malware removal.
-* [Stay Loyal's Minecraft Accounts](http://www.hackforums.net/showthread.php?tid=4164196) - Minecraft accounts for sale.
 * [Igniter's Signature/Logo Design Service](http://www.hackforums.net/showthread.php?tid=4159897) - Signatures and logos from Ingniter.
 * [adampelletgun's Hulu Account Emporium](http://www.hackforums.net/showthread.php?tid=3873762) - Hulu Accounts from adampelletgun.
 * [adampelletgun's Netflix Account Emporium](http://www.hackforums.net/showthread.php?tid=3792653) - Netflix Accounts from adampelletgun.
@@ -71,12 +66,8 @@ Services and Products
 * [Dallas' Twitch Services](http://www.hackforums.net/showthread.php?tid=4170700) - Twitch.tv services for OMC.
 * [143VPN](http://www.hackforums.net/showthread.php?tid=3951528) - VPN Service. 
 * [RazorScanner](http://razorscanner.com/) - Scan your files with 60 AVs, and no distribution of samples. 
-* [Magicmann's 7-Day Xbox Live Shop](http://www.hackforums.net/showthread.php?tid=4199945) - 7 Day codes for Xbox Live. 
 * [GetFamous' Social Media Marketing](http://www.hackforums.net/showthread.php?tid=3983695) - Social media services for OMC.
-* [Black Cows Internet Services](http://www.hackforums.net/showthread.php?tid=3864550) - Web Hosting, VPSes, and more.
-* [API System](http://www.hackforums.net/showthread.php?tid=3546609) - Manage your stresser API keys.  
-* [Sext's Graphics Shop](http://www.hackforums.net/showthread.php?tid=4207253) - Get graphics for OMC here. 
-* [Snapchat™'s Crypting Service](http://www.hackforums.net/showthread.php?tid=4207537) - Get your files crypted by Snapchat™ for OMC.
+* [Black Cows Internet Services](http://www.hackforums.net/showthread.php?tid=3864550) - Web Hosting, VPSes, and more.  
 * [Anoncloud Storage](http://www.hackforums.net/showthread.php?tid=4210259) - Encrypted storage in the cloud.
 * [DeadPool's Graphics Shop](http://www.hackforums.net/showthread.php?tid=4229500) - Graphics at a reasonable price. 
 * [ZionVPS](http://www.hackforums.net/showthread.php?tid=4240452) - OpenVZ VPS for OMC.
