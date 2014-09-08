@@ -91,5 +91,4 @@ Services and Products
 
 ##Exchanges
 * [Allcrypt's Omnicoin Market (First Independent Exchange)](https://www.allcrypt.com/market?id=672)
-* [OMC-Pay Exchange](http://omc-pay.com/exchange/index.php)
 * There are a number of personal exchange services on HF but we strongly discourage using these, as they are often higher prices and do not help the omnicoin economy. Omnicoin will hopefully be supported by more 3rd party exchanges soon.
