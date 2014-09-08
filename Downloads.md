@@ -33,7 +33,7 @@ Next you will need to download the source code. When working with git repositori
 ### 3. Build the daemon
 Enter the directory we just downloaded the source code to using `cd`.
 
-    cd Omnicoin
+    cd Omnicoin/src
 
 Now, use `make` to actually compile the program. We tell `make` to use makefile.unix, which contains instructions for the program on how to compile it correctly. You can also specify `USE_UPNP=-` in order to compile the daemon without UPnP support. If you are going to run this on a server, you are not going to need it. If you do want UPnP support, simply change the minus (-) to a 1.
 
