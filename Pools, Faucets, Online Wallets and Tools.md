@@ -4,6 +4,7 @@
 
 ##Faucets
 * [GPT Now](http://gptnow.com/) - Site with ways to earn, and an option to cash out in OMC.
+* [FreeOmnicoins](http://freeomnicoins.com/) - Come back every hour and roll for a chance to win OMC.
 
 ##Tools
 * [Omnicoin Mining Calculator](http://omccalc.herokuapp.com/) - A calculator to determine how much you might earn in a given timeframe. Currently under maintenance.
