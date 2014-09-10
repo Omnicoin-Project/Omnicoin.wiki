@@ -1,9 +1,9 @@
 The Omnicoin Team
 =================
 
+- [**ӍeshCollider**](http://www.hackforums.net/member.php?action=profile&uid=2015410)
 - [**Crypto™**](http://www.hackforums.net/member.php?action=profile&uid=1088934)
 - [**Doctor Blue**](http://www.hackforums.net/member.php?action=profile&uid=1439038)
-- [**ӍeshCollider**](http://www.hackforums.net/member.php?action=profile&uid=2015410)
 - [**Abraham Lincoln**](http://www.hackforums.net/member.php?action=profile&uid=1256441)
 - [**Omniscient**](http://www.hackforums.net/member.php?action=profile&uid=)
 
