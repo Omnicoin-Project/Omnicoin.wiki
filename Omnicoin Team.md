@@ -17,9 +17,9 @@ The Omnicoin Team
 - [**TheOpenBox**](http://www.hackforums.net/member.php?action=profile&uid=1021780) - Thanks for the OMC Logo :)
 - [**Orgy**](http://www.hackforums.net/member.php?action=profile&uid=182754) - Despite your Double Asswipe award, you've been very helpful.
 - [**Aurora**](http://www.hackforums.net/member.php?action=profile&uid=888979) - You were the spark that started the Omnicoin wildfire. Thank you for V1!
-- [**Magicmann**](http://www.hackforums.net/member.php?action=profile&uid=1964831) - Thank you for your help with omnicoin.
-- [**Xen0n**](http://www.hackforums.net/member.php?action=profile&uid=1787706) - Thank you for your help with omnicoin, and your amazing website
+- [**Magicmann**](http://www.hackforums.net/member.php?action=profile&uid=1964831) - Thank you for your help with omnicoin, and your work on the pool team.
+- [**Xen0n**](http://www.hackforums.net/member.php?action=profile&uid=1787706) - Thank you for your help with omnicoin, your amazing website and your work on the pool team
 - [**Cryptic™**](http://www.hackforums.net/member.php?action=profile&uid=716331) for providing us with equipment support
 - **Antarctica**, [**Cyber CEO**](http://www.hackforums.net/member.php?action=profile&uid=1287489), [**Dribbles**](http://www.hackforums.net/member.php?action=profile&uid=596861), and many others for helping make this coin into something great. 
-- The Pool Team consisting of [**Xen0n**](http://www.hackforums.net/member.php?action=profile&uid=1787706), [**Doctor Blue**](http://www.hackforums.net/member.php?action=profile&uid=1439038), [**RDCA**](http://www.hackforums.net/member.php?action=profile&uid=580684), [**Magicmann**](http://www.hackforums.net/member.php?action=profile&uid=1964831), [**Krew**](http://www.hackforums.net/member.php?action=profile&uid=792136) and [**Matt**](http://www.hackforums.net/member.php?action=profile&uid=1354902)
+- Thank you to [**RDCA**](http://www.hackforums.net/member.php?action=profile&uid=580684), [**Krew**](http://www.hackforums.net/member.php?action=profile&uid=792136) and [**Matt**](http://www.hackforums.net/member.php?action=profile&uid=1354902) for being part of the pool team.
 - And many more!
