@@ -26,6 +26,6 @@
 
 ##Under development
 * [OMC Online wallet](http://www.hackforums.net/showthread.php?tid=4434541) by [Zettabit]
-* Omnicoin online wallet by [Abraham Lincoln](http://www.hackforums.net/member.php?action=profile&uid=1256441)
+* [Omnicoin online wallet](https://omnicha.in/wallet) by [Abraham Lincoln](http://www.hackforums.net/member.php?action=profile&uid=1256441)
 * OMC android wallet by [MeshCollider](http://www.hackforums.net/member.php?action=profile&uid=2015410)
 * OmnicoinJ by [MeshCollider](http://www.hackforums.net/member.php?action=profile&uid=2015410)
