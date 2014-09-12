@@ -11,7 +11,7 @@ The Omnicoin Team
 (These aren't _technically_ official members of the Omnicoin team, but have helped OMC in a big way)
 - [**Crypto Miner**](http://www.hackforums.net/member.php?action=profile&uid=1302310) - The lead coder of OMC v2! Your work on omnicoin has been amazing.
 - [**Alex™**](http://www.hackforums.net/member.php?action=profile&uid=472126) - Thanks for the wallet, unfortunate though it was.
-- [Knar](http://www.hackforums.net/member.php?action=profile&uid=1753641) - thanks for your wallet too.
+- [**Knar**](http://www.hackforums.net/member.php?action=profile&uid=1753641) - thanks for your wallet too.
 - [**Sh1eld**](http://www.hackforums.net/member.php?action=profile&uid=608523) - A little bit of everything. 
 - [**microsfot**](http://www.hackforums.net/member.php?action=profile&uid=2165859) - Thanks for the Mac Binary!
 - [**Linux.**](http://www.hackforums.net/member.php?action=profile&uid=871177) - Multiple services on OMC-Pay.com :) And I have his former username ;)
