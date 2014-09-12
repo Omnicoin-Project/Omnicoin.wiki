@@ -1,4 +1,4 @@
-First, head over to the [Downloads Page](https://github.com/Omnicoin-Project/Omnicoin/wiki/Downloads), and download the appropriate wallet for your operating system. An offline wallet on your computer is currently the only available option for storing your omnicoins. We are currently developing online wallets and android wallets, but these are not yet completed.
+First, head over to the [Installation Instructions](https://github.com/Omnicoin-Project/Omnicoin/wiki/Installation-Instructions) page, and download the appropriate wallet for your operating system. An offline wallet on your computer is currently the only available option for storing your omnicoins. We are currently developing online wallets and android wallets, but these are not yet completed.
 
 Run the omnicoin wallet, and wait for the wallet to sync. This may take a while, as your wallet is downloading the entire omnicoin blockchain. The next time you run the wallet, the syncing progress will be much shorter (usually less than a minute) because the blockchain only needs to be fully downloaded once.
 
