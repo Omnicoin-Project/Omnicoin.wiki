@@ -6,7 +6,7 @@
 
 ##Table of Contents
 * [Getting Started](https://github.com/Omnicoin-Project/Omnicoin/wiki/Getting-Started)
-* [Downloads](https://github.com/Omnicoin-Project/Omnicoin/wiki/Downloads)
+* [Installation Instructions](https://github.com/Omnicoin-Project/Omnicoin/wiki/Installation-Instructions)
 * [Services and Products](https://github.com/Omnicoin-Project/Omnicoin/wiki/Services-and-Products)
 * [Pools, Faucets, Online-Wallets and Tools](https://github.com/Omnicoin-Project/Omnicoin/wiki/Pools,-Faucets,-Online-Wallets-and-Tools)
 * [Frequently Asked Questions](https://github.com/Omnicoin-Project/Omnicoin/wiki/FAQ)
