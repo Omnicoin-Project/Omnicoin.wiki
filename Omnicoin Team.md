@@ -26,4 +26,4 @@ The Omnicoin Team
 - And many more!
 
 ###Omnicoin on Twitter
-Follow us on twitter - https://twitter.com/omnicoinorg
+Follow us on twitter @OmnicoinOrg - https://twitter.com/omnicoinorg
