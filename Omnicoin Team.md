@@ -24,3 +24,6 @@ The Omnicoin Team
 - **Antarctica**, [**Cyber CEO**](http://www.hackforums.net/member.php?action=profile&uid=1287489), [**Dribbles**](http://www.hackforums.net/member.php?action=profile&uid=596861), and many others for helping make this coin into something great. 
 - Thank you to [**RDCA**](http://www.hackforums.net/member.php?action=profile&uid=580684), [**Krew**](http://www.hackforums.net/member.php?action=profile&uid=792136) and [**Matt**](http://www.hackforums.net/member.php?action=profile&uid=1354902) for being part of the pool team.
 - And many more!
+
+###Omnicoin on Twitter
+https://twitter.com/omnicoinorg
