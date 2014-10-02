@@ -9,6 +9,7 @@
 ##Tools
 * [Omnicoin Mining Calculator](http://omccalc.herokuapp.com/) - A calculator to determine how much you might earn in a given timeframe. Currently under maintenance.
 * [Omnicha.in](http://omnicha.in/) - Official block explorer.
+* [CoinPayments Block Explorer](http://explorer.coinpayments.net/index.php?chain=5) - Block explorer by CoinPayments.net
 * [OMC-Live](http://omc-live.com/) - A live updating page of prices and pool stats.
 * [OMC-Rates](http://omc-rates.com/) - A live updating Omnicoin price page.
 
