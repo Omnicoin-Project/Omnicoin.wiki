@@ -25,9 +25,13 @@
 * [OMC Market Skype Chat](http://www.hackforums.net/showthread.php?tid=4175616) - A market skype chat for all.
 * [Unite's Easter OMC Giveaway](http://www.hackforums.net/showthread.php?tid=4180176) - Unite's Easter giveaway.
 * [Omnicoin Graphics Resources Compiled by VirusTotal](http://www.hackforums.net/showthread.php?tid=4212625) - A collection of Omnicoin graphics.
+* [CoinUniverse Forum](http://coinuniverse.org/) - A marketplace forum based around cryptocurrencies and scam-free trading. Omnicoin, Bitcoin and Litecoin are the official currencies used.
+
+##Online Wallets
+* [Omnichain Wallet](https://omnicha.in/wallet) - An online omnicoin wallet by [Abraham Lincoln](http://www.hackforums.net/member.php?action=profile&uid=1256441)
+* [Allcrypt](https://www.allcrypt.com/market?id=672) can also be used as an online wallet
 
 ##Under development
 * [OMC Online wallet](http://www.hackforums.net/showthread.php?tid=4434541) by [Zettabit]
-* [Omnicoin online wallet](https://omnicha.in/wallet) by [Abraham Lincoln](http://www.hackforums.net/member.php?action=profile&uid=1256441)
 * OMC android wallet by [MeshCollider](http://www.hackforums.net/member.php?action=profile&uid=2015410)
 * OmnicoinJ by [MeshCollider](http://www.hackforums.net/member.php?action=profile&uid=2015410)
