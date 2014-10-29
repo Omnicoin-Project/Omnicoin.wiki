@@ -22,5 +22,3 @@ Old logo - http://i.imgur.com/Jmyyg5V.png <br />
 Alternative logo - http://i.imgur.com/WCHARED.png
 
 Icon - https://github.com/caffeinewriter/omnicoin-calculator/blob/master/public/images/favicon.ico
-
-The OMC team todo list: http://pastebin.com/c1sWvLR7
