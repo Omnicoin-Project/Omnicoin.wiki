@@ -22,7 +22,7 @@ Old logo - http://i.imgur.com/Jmyyg5V.png <br />
 Alternative logo - http://i.imgur.com/WCHARED.png
 
 Animations:
-1- http://i.imgur.com/ofZMGN3.gif
+1- http://i.imgur.com/ofZMGN3.gif <br />
 2- http://i.imgur.com/OPMHs6x.gifv
 
 Icon - https://github.com/caffeinewriter/omnicoin-calculator/blob/master/public/images/favicon.ico
