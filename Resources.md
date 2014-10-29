@@ -21,7 +21,7 @@ Omnicoin Character - Ø - (U+00D8)
 Old logo - http://i.imgur.com/Jmyyg5V.png <br />
 Alternative logo - http://i.imgur.com/WCHARED.png
 
-Animations:
+Animations: <br />
 1- http://i.imgur.com/ofZMGN3.gif <br />
 2- http://i.imgur.com/OPMHs6x.gifv
 
