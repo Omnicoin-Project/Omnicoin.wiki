@@ -23,6 +23,6 @@ Alternative logo - http://i.imgur.com/WCHARED.png
 
 Animations: <br />
 1- http://i.imgur.com/ofZMGN3.gif <br />
-2- http://i.imgur.com/OPMHs6x.gifv
+2- http://i.imgur.com/OPMHs6x.gif
 
 Icon - https://github.com/caffeinewriter/omnicoin-calculator/blob/master/public/images/favicon.ico
