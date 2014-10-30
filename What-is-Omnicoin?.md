@@ -1,0 +1,1 @@
+An introduction to Omnicoin and the world of cryptocurrencies
