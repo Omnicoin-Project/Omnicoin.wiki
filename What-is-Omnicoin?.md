@@ -1,1 +1,1 @@
-An introduction to Omnicoin and the world of cryptocurrencies
+An introduction to Omnicoin and the world of cryptocurrencies. Under construction.
