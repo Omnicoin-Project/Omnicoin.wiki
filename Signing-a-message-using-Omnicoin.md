@@ -2,17 +2,20 @@ This tutorial is targeted for use with the MyBB plugin address verification syst
 
 1. Open Omnicoin-qt and navigate to the "Receive Coins" tab
 
-<img src="http://s27.postimg.org/5o7jqu103/omc.png" />
+<img src="http://i.imgur.com/YtypP1Y.png" />
 
 2. Select the address you wish to sign the message with, then click "Sign Message" at the bottom of the window.
 
-<img src="http://s27.postimg.org/5o7jqu103/omc.png" />
+<img src="http://i.imgur.com/ptw5MGj.png" />
 
 3. Enter the message you wish to sign, and then click "Sign Message".
 
-<img src="http://s27.postimg.org/5o7jqu103/omc.png" />
+<img src="http://i.imgur.com/7HKixFz.png" />
 
 4. If your wallet is encrypted, you will be required to type in your wallet passphrase.
 
-<img src="http://s27.postimg.org/5o7jqu103/omc.png" />
+<img src="http://i.imgur.com/APBeAi4.png" />
+
 5. Copy the newly generated signature from the box labelled signature. That is your signed message.
+
+<img src="http://i.imgur.com/avVk6QS.png" />
