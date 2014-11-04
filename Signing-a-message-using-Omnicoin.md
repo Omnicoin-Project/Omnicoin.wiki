@@ -6,4 +6,6 @@ This tutorial is targeted for use with the MyBB plugin address verification syst
 
 3. Enter the message you wish to sign, and then click "Sign Message".
 
-4. Copy the newly generated signature from the box labelled signature. That is your signed message.
+4. If your wallet is encrypted, you will be required to type in your wallet passphrase.
+
+5. Copy the newly generated signature from the box labelled signature. That is your signed message.
