@@ -10,3 +10,4 @@ This tutorial is targeted for use with the MyBB plugin address verification syst
 <img src="http://i.imgur.com/APBeAi4.png" />
 5. Copy the newly generated signature from the box labelled signature. That is your signed message.
 <img src="http://i.imgur.com/avVk6QS.png" />
+*(The signature has been covered up in this image to protect my address)*
