@@ -32,9 +32,10 @@ Reward Half: 100010 blocks, or roughly 208 days
 
 ###Custom Addresses
 _If you want to generate a custom OMC address using vanitygen, use this command:_
-'vanitygen -X 115 oMesh'
 
-_(Replace Mesh with whatever you want at the start of your address.)_
+`vanitygen -X 115 oPattern`
+
+_(Replace Pattern with whatever you want at the start of your address.)_
 
 ###Setting up nodes
 - [Windows VPS](http://www.hackforums.net/showthread.php?tid=4221189)
