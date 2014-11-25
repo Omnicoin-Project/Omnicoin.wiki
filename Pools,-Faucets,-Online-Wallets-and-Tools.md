@@ -1,6 +1,5 @@
 ##Pools
 * [Blue's Pool](http://pool.omnicoin.cc) - Doctor Blue's mining pool.
-* [MineOmni.pw](http://www.mineomni.pw/) - Krew & Matt's Omnicoin Pool
 
 ##Faucets
 * [FreeOmnicoins](http://freeomnicoins.com/) - Come back every hour and roll for a chance to win OMC.
