@@ -2,7 +2,7 @@ This page is under construction.
 
 Our first priority is to fix the KGW timewarp vulnerability. You can view this in Issue #7. We are planning to switch to the DGW 3 targeting algorithm. As this will require an update to all clients, we will use this opportunity to change the alert key.
 
-We want to develop a new desktop wallet program. This new software will be mroe secure and stable, and will fix issues such as the current wallet hanging on close. We currently plan these new features: a chatbox, wallet theme changer, ability to easily export/print private keys, ability to import and export the wallet.dat (and perhaps, the ability to dump private keys from a wallet.dat without importing), dynamic peer finding system, DNS, or something similar. 
+We want to develop a new desktop wallet program. This new software will be more secure and stable, and will fix issues such as the current wallet hanging on close. We currently plan these new features: a chatbox, wallet theme changer, ability to easily export/print private keys, ability to import and export the wallet.dat (and perhaps, the ability to dump private keys from a wallet.dat without importing), dynamic peer finding system, DNS, or something similar. 
 
 We need a more reliable system for cross compilation of the wallet to all operating systems.
 
