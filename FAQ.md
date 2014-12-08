@@ -3,7 +3,7 @@ Frequently Asked Questions
 
 ##My wallet isn't syncing! Help!
 
-_There are a couple possible fixes for this._
+Wallet syncing does take time. I advise you just wait for a while, and your wallet should connect to the omnicoi network and start syncing. If you believe something is wrong and it is not syncing, here are a couple of possible fixes for this:
 
 - **Fix 1:** Run Omnicoin for the first time so that the Omnicoin data directory is created. After that, create the configuration file for OMC using the code found on the [Downloads page](https://github.com/Omnicoin-Project/Omnicoin/wiki/Downloads#configuration-file)
 
@@ -37,24 +37,11 @@ Chances are, if it's constantly out of sync, you either aren't connected to func
 
 If you get this message simply wait and be patient. The network requires 10 confirmations in order to grant you your funds in order to avoid double spending. 
 
-
-##I'm connected to the network but it still shows me as out of sync
-
-If you are out of sync with the network and you have connections to peers then it is often a problem with your date and time. You may need to open up command prompt as an administrator and type the following commands to sync your clock (hitting enter after each one):
-```
-C:\> Net start w32time 
-C:\> w32tm /resync
-```
-
-This should synchronize your computer's clock with the world time.
-
-
 ##A fatal error occurred
 
 OmniCoin can no longer continue safely and will quit. Also known as Runaway Exception.
 
 When this happens it will reference a point which is corrupted, usually the blockchain file you have. Before I tell you how to solve this, back up your wallet.dat file, I do not want to be responsible for you deleting it and losing all your coin. To fix this if it is a database error you would need to delete the blk0001.dat and blkindex.dat files from your C:\Users\NamedAccount\Appdata\Roaming\Omnicoin and then restart the client. This will cause the blockchain to be redownloaded and as long as you did not delete your wallet.dat file your balance will not be lost. 
-
 
 ##I can't remember the password I put on my wallet
 
