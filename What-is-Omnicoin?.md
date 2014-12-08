@@ -25,7 +25,7 @@ A block is a record in the block chain that contains and confirms many waiting t
 The block chain is a public record of Omnicoin transactions in chronological order. The block chain is shared between all Omnicoin users. It is used to verify the permanence of Omnicoin transactions and to prevent double spending.
 
 **Block Reward**
-The reward earned by solving a block. In Omnicoin's case it was 66.85, this reward halves every 10010 blocks and is currently 33.425
+The reward earned by solving a block. In Omnicoin's case it was 66.85, this reward halves every 100,010 blocks and is currently 33.425
 
 **Branching Point**
 The block at which the block chain diverges into multiple chain branches
