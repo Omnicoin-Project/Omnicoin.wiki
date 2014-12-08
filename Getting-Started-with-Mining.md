@@ -43,7 +43,7 @@ To find out what video card you have follow these steps:
 There you go! That's your video card(s) which you can now look up using this link. If it is not under there you will most likely find it on google by searching '<your video card> hash rate'. If you have no success let me know and I'll see if I can help you out. 
 
 **Can I mine with a laptop?**
-You can, but I wouldn't recommend it. Laptops have integrated graphics cards which offer poor hash rates and many people have experienced laptop failure in some way due to over working it through mining. 
+You can, but I wouldn't recommend it. Laptops have integrated graphics cards which offer poor hash rates and many people have experienced laptop failure in some way due to over working it through mining. Mining with a smartphone would be even less efficient.
 
 **Solo mining verse pool mining**
 Solo mining is when you are hashing alone to try to solve the block. A pool is a group of people mining together that will split the reward if they solve the block. Very very rarely will it be better to mine alone as when you mine in a pool you'll be contributing to the greater hash rate (pool hash rate) and will receive rewards accordingly. If you have a mining rate of 20MH/s in a pool of 300MH/s in a network of 500MH/s then your pool is likely to solve the block 3 in 5 times, and of those times you would receive 6.67% of the block reward as that was your contribution towards solving it. 
