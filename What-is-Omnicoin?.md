@@ -1,4 +1,4 @@
-Omnicoin is a crypto currency. In short, Omnicoin is a digital decentralized peer-to-peer fiat currency which acts as a bank account with almost no fees and no chargebacks with quick transfers where your payments can't get held and your funds can't get frozen.
+Omnicoin is a crypto currency. In short, Omnicoin is a digital decentralized peer-to-peer fiat currency which acts as a bank account with almost no fees and no chargebacks with quick transfers where your payments can't get held and your funds can't get frozen. Why should I use Omnicoins? Because it's fast, cost effective, there are no chargebacks, no frozen funds and you have complete control over your own funds. 
 
 The first and most famous crypto currency was Bitcoin. Omnicoin is similar to Bitcoin, but it known as an "altcoin" or alternative coin. Omnicoin uses different algorithms, ports and specifications, but works in a very similar manner to and is just as secure as bitcoin.
 
