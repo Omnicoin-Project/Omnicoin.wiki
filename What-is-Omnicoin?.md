@@ -132,51 +132,51 @@ Peer-to-peer refers to systems that work like an organized collective by allowin
 **Priority**
 A scoring mechanism to help ensure that expensive data storage isn't consumed by lower quality and spam. Low priority transactions will not get included by a miner if the limited space is already filled by higher priority transactions. A transaction fee will affect priority.
 
-Private Key
+**Private Key**
 A private key is a secret piece of data that proves your right to spend omnicoins from a specific wallet through a cryptographic signature. Your private key(s) are stored in your computer if you use a software wallet; they are stored on some remote servers if you use a web wallet. Private keys must never be revealed as they allow you to spend omnicoins for their respective Omnicoin wallet.
 
-Pool
+**Pool**
 A collection of mining clients which collectively mine a block, and then split the reward between them. Mining pools are a useful way to increase your probability of successfully mining a block as the difficulty rises.
 
-Private key
+**Private key**
 An alphanumeric string kept secret by the user, and designed to sign a digital communication when hashed with a public key. In the case of omnicoin, this string is a private key designed to work with a public key. The public key is a omnicoin address (see Omnicoin address).
 
-Public key
+**Public key**
 An alphanumeric string which is publicly known, and which is hashed with another, privately held string to sign a digital communication. In the case of omnicoin, the public key is a omnicoin address.
 
-Reorganize
+**Reorganize**
 A block chain reorganize happens when one chain becomes longer than the one you are currently working on. All of the blocks in the old chain that are not in the new one become orphan blocks, and their generations are invalidated. Transactions that use the newly-invalid generated coins also become invalid, though this is only possible in large chain splits because generations can't be spent for 100 blocks. The number of confirmations for transactions may change after a reorg, and transactions that are not in the new chain will become "0/unconfirmed" again. If a transaction in the old chain conflicts with one in the new chain (as a result of double-spending), the old one becomes invalid.
 
-Scrypt
+**Scrypt**
 The cryptographic function used by Omnicoin, designed to be particularly friendly to CPU and GPU miners, while offering little advantage to ASIC miners.
 
-Seed Nodes
+**Seed Nodes**
 Nodes whose IP addresses are included in the Omnicoin client for use during a new installation when the normal bootstrapping process through IRC wasn't possible.
 
-Signature
+**Signature**
 A digital digest produced by hashing private and public keys together to prove that a omnicoin transaction came from a particular address.
 A cryptographic signature is a mathematical mechanism that allows someone to prove ownership. In the case of Omnicoin, a Omnicoin wallet and its private key(s) are linked by some mathematical magic. When your Omnicoin software signs a transaction with the appropriate private key, the whole network can see that the signature matches the omnicoins being spent. However, there is no way for the world to guess your private key to steal your hard-earned omnicoins.
 
-Super Nodes
+**Super Nodes**
 A participant in a p2p network which connects to as many other nodes as possible.
 
-Stale
+**Stale**
 When a omnicoin block is successfully hashed, any others attempting to hash it may as well stop, because it is now ‘stale’. They would simply be repeating work that someone else has already done, for no reward. The term is also used in mining pools to describe a share of a hashing job that has already been completed.
 
-Terahashes/sec
+**Terahashes/sec**
 The number of hashing attempts possible in a given second, measured in trillions of hashes (thousands of Gigahashes).
 
-Transaction block
+**Transaction block**
 A collection of transactions on the omnicoin network, gathered into a block that can then be hashed and added to the block chain.
 
-Transaction Fee
+**Transaction Fee**
 A voluntary fee which can be added to a transaction which is used as an incentive to add the omnicoin transaction to a block. The fee determines the likelihood of inclusion in any given block, where a high fee included with a transaction has a priority over transactions with a lower fee included or no fee at all.
 
-Vanity address
+**Vanity address**
 A omnicoin address with a desirable pattern, such as a name.
 
-Volatility
+**Volatility**
 The measurement of price movements over time for a traded financial asset (including omnicoin).
 
-Wallet
+**Wallet**
 A Omnicoin wallet is loosely the equivalent of a physical wallet on the Omnicoin network. The wallet actually contains your private key(s) which allow you to spend the omnicoins allocated to it in the block chain. Each Omnicoin wallet can show you the total balance of all omnicoins it controls and lets you pay a specific amount to a specific person, just like a real wallet. This is different to credit cards where you are charged by the merchant.
