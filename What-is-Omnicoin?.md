@@ -8,7 +8,7 @@ Miners use their computer hardware to verify transactions. To verify transaction
 
 When you download the omnicoin wallet, it will connect to the rest of the omnicoin network. Follow the instructions on the getting started page to do this. From there, after your wallet has synced, you will be able to receive and send omnicoins using addresses. An address is an anonymous string of numbers and letters. You can generate a new address whenever you like, and it is recommended you generate a new address for every transaction you make, to keep things as anonymous as possible. 
 
-Each address has a balance associated with it. If you lose the address, you lose the OMC. That is why it is very important to back up your wallet. Each address has a "private key", which only you have. If you give the private key to someone else, they can steal the omnicoin from that address. It is very important that you keep your private keys safe. Read more in the "Securing your wallet" tutorial.
+Each address has a balance associated with it. If you lose the address, you lose the OMC. That is why it is very important to back up your wallet. Each address has a "private key", which only you have. If you give the private key to someone else, they can steal the omnicoin from that address. It is very important that you keep your private keys safe. Follow the safety recommendation on the [Getting Started](https://github.com/Omnicoin-Project/Omnicoin/wiki/Getting-Started) page.
 
 VOCABULARY
 ==========
