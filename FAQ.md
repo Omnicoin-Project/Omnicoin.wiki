@@ -69,3 +69,7 @@ _Thanks to [Aceman](http://www.hackforums.net/member.php?action=profile&uid=9348
 ## How do I acquire Omnicoin?
 
 It is recommeneded you use an exchange to purchase Omnicoin. You will first need to buy Bitcoin, and then use the Bitcoin to buy OMC. Check out the list of exchanges [here](https://github.com/Omnicoin-Project/Omnicoin/wiki/Services-and-Products#exchanges). [Here](http://www.hackforums.net/showthread.php?tid=4575108) is a tutorial on how to buy OMC with Allcrypt.
+
+## What was OMCv1 ?
+
+Omnicoin v1 (prior to March 29th, 2014) was the first release. Unfortunately, due to bad planning and development, this release was scrapped and Omnicoin v2 was released. OMCv1 coins are not compatible with OMCv2. Rest assured, v2 will never be scrapped. OMCv1 was created on 12/12/2013 and was relaunched as OMCv2 on 03/29/2014.
