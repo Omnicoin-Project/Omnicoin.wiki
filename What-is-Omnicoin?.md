@@ -2,13 +2,15 @@ Omnicoin is a crypto currency. In short, Omnicoin is a digital decentralized pee
 
 The first and most famous crypto currency was Bitcoin. Omnicoin is similar to Bitcoin, but it known as an "altcoin" or alternative coin. Omnicoin uses different algorithms, ports and specifications, but works in a very similar manner to and is just as secure as bitcoin.
 
-The key to being a peer-to-peer currency, is that no single person controls it. Everyone who runs a wallet on their computer, has a say in the currency. In order for this to work, a verification system must be put in place to make sure people do not "double spend" their coins, or try to spend coins they do not have. This is where miners come in.
+The key to being a peer-to-peer currency, is that no single person controls it. Everyone who runs a wallet on their computer, has a say in the currency. In order for this to work, a verification system must be put in place to make sure people do not "double spend" their coins, or try to spend coins they do not have. This is where miners come in. Before a payment goes through it will often require multiple confirmations, 10 for the omnicoin network. A confirmation is whenever the transaction is included in a block, and for each block in the blockchain afterwards.
 
 Miners use their computer hardware to verify transactions. To verify transactions, they are placed into a "block". This block is then hashed (put through an encryption algorithm to generate a string of numbers and letters). There are certain requirements for the hash to have, in order to regulate mining difficulty, so miners must repeatedly hash the block while changing a "nonce" (just a number) slightly in order to get a good hash. This is a difficult process, and so miners are rewarded for their efforts with new Omnicoins. After a block has been hashed, and the hash meets the requirements, all the clients on the omnicoin network (anyone who has a wallet) will accept the transactions in the block as legitimate, and the block will be added to the "blockchain". The blockchain is just a huge list of all past transactions, and a copy is stored on everyone's computer who is part of the network, to ensure no one tampers with it.
 
+You need a digital wallet to start, this will hold all of your coins for you. There is no limit to how many addresses you can have but once you have that specific one no one else will ever be able to use it. You can have as many wallets as you like, though this is not particularly recommended. 
+
 When you download the omnicoin wallet, it will connect to the rest of the omnicoin network. Follow the instructions on the [Getting Started](https://github.com/Omnicoin-Project/Omnicoin/wiki/Installation-Instructions) page to do this. From there, after your wallet has synced, you will be able to receive and send omnicoins using addresses. An address is an anonymous string of numbers and letters. You can generate a new address whenever you like, and it is recommended you generate a new address for every transaction you make, to keep things as anonymous as possible. 
 
-Each address has a balance associated with it. If you lose the address, you lose the OMC. That is why it is very important to back up your wallet. Each address has a "private key", which only you have. If you give the private key to someone else, they can steal the omnicoin from that address. It is very important that you keep your private keys safe. Follow the safety recommendation on the [Getting Started](https://github.com/Omnicoin-Project/Omnicoin/wiki/Getting-Started) page.
+Each address has a balance associated with it. If you lose the address, you lose the OMC. That is why it is very important to back up your wallet. Each address has a "private key", which only you have. If you give the private key to someone else, they can steal the omnicoin from that address. It is very important that you keep your private keys safe. Follow the safety recommendation on the [Getting Started](https://github.com/Omnicoin-Project/Omnicoin/wiki/Getting-Started) page. 
 
 VOCABULARY
 ==========
@@ -23,7 +25,7 @@ A block is a record in the block chain that contains and confirms many waiting t
 The block chain is a public record of Omnicoin transactions in chronological order. The block chain is shared between all Omnicoin users. It is used to verify the permanence of Omnicoin transactions and to prevent double spending.
 
 **Block Reward**
-The reward earned by solving a block. In Omnicoin's case it is 66.85.
+The reward earned by solving a block. In Omnicoin's case it was 66.85, this reward halves every 10010 blocks and is currently 33.425
 
 **Branching Point**
 The block at which the block chain diverges into multiple chain branches
