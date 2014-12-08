@@ -65,3 +65,7 @@ Unfortunately that means you're out of luck, there is nothing that can be done. 
 Some antivirus software will detect omnicoin-qt as a false positive. If this happens to you, DON'T PANIC. You have not lost your coins. Your antivirus only deleted the omnicoin-qt executable but your wallet.dat is safe. Make sure you back it up just in case, then simply re-download the wallet and add it to your antivirus exclusions list before you run it.
 
 _Thanks to [Aceman](http://www.hackforums.net/member.php?action=profile&uid=934881) for some of the frequently asked troubleshooting advice_
+
+## How do I acquire Omnicoin?
+
+It is recommeneded you use an exchange to purchase Omnicoin. You will first need to buy Bitcoin, and then use the Bitcoin to buy OMC. Check out the list of exchanges [here](https://github.com/Omnicoin-Project/Omnicoin/wiki/Services-and-Products#exchanges). [Here](http://www.hackforums.net/showthread.php?tid=4575108) is a tutorial on how to buy OMC with Allcrypt.
