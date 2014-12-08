@@ -57,3 +57,5 @@ After registering on these pools you'll want to set up 'workers'. The purpose of
 
 **Can I mine with a botnet?**
 Yes you can but be aware that the rates will be much lower and you would need a silent miner to do so. You should also be aware that some pool owners ban the use of botnets. To get a silent miner you either need to find a free one, purchase one in the marketplace, or create one yourself.
+
+_Thanks to [Aceman](http://www.hackforums.net/member.php?action=profile&uid=934881) for the Mining FAQ_
