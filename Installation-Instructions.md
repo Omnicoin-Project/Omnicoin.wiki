@@ -60,8 +60,6 @@ rpcuser=OmnicoinUserNameChangeMePls
 rpcpassword=PaSswordDON'tKEePThisAsThis
 addnode=192.99.42.164
 addnode=192.99.42.206
-addnode=192.99.42.238
-addnode=204.44.122.123
 server=1
 daemon=1
 ```
