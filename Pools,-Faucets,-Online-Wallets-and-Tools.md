@@ -1,5 +1,6 @@
 ##Pools
 * [Blue's Pool](http://pool.omnicoin.cc) - Doctor Blue's mining pool.
+* [OmniPool](https://omnicha.in/pool) - Abraham Lincoln's mining pool.
 
 ##Faucets
 * [FreeOmnicoins](http://freeomnicoins.com/) - Come back every hour and roll for a chance to win OMC.
