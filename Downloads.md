@@ -10,3 +10,6 @@ v0.9 Signature: [Omnicoin OS X.zip.asc](http://pastie.org/pastes/9889094/text)
 Primary: v0.9 [Omnicoin Windows.zip](https://github.com/Omnicoin-Project/Omnicoin/releases/tag/v0.9.0.0) | Mirror: [Omnicoin Windows.zip](https://app.box.com/s/ctrgb35u3qm46tzqzs7viccoqn1ny2dr)     
 v0.9 Signature: [Omnicoin Windows.zip.asc](http://pastie.org/pastes/9889097/text)  
 v0.9 Authenticode: [signing.crt](http://pastie.org/pastes/9889142/text)  
+
+# Anti-Virus
+The OmniCoin executable will be flagged as a variant of `Trojan.BitCoinMiner` or `Win32/BitCoinMiner.BJ`, due to the fact you can use the client to mine OmniCoin. **The file is safe to run! You can always verify the signature if need be.**
