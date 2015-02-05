@@ -4,7 +4,7 @@ Our key lives at [Keybase/Omnicoin](https://keybase.io/omnicoin). **With the exc
 
 ## OS X
 Mirror: v0.9 [Omnicoin OS X.zip](https://app.box.com/s/kibv00mdhfi20z7ckk7ffhlxeforjd7r)  
-v0.9: [Omnicoin OS X.zip.asc](http://pastie.org/pastes/9889094/text)  
+v0.9 Signature: [Omnicoin OS X.zip.asc](http://pastie.org/pastes/9889094/text)  
 
 ## Windows
 
