@@ -1,7 +1,3 @@
-This page is under construction.
-
-Our first priority is to fix the KGW timewarp vulnerability. You can view this in Issue #7. We are planning to switch to the DGW 3 targeting algorithm. As this will require an update to all clients, we will use this opportunity to change the alert key.
-
 We want to develop a new desktop wallet program. This new software will be more secure and stable, and will fix issues such as the current wallet hanging on close. We currently plan these new features: a chatbox, wallet theme changer, ability to easily export/print private keys, ability to import and export the wallet.dat (and perhaps, the ability to dump private keys from a wallet.dat without importing), dynamic peer finding system, DNS, or something similar. 
 
 We need a more reliable system for cross compilation of the wallet to all operating systems.
@@ -17,3 +13,7 @@ OmnicoinJ development continues, which will lead on to an android wallet and a l
 The official block explorer is undergoing enhancements, and the API will soon be able to be used in the development of simple mobile wallet clients (for Android and iOS).
 
 We are continually working on updates to the official wiki and website, as well as writing tutorials and documentation for the coin.
+
+---------------------------------------------------------------------------------------------------------
+
+- We have made the change to DGW and at the same time have added static client support, enabled UPNP and QR codes, and updated the alert private keys. This fixes the KGW Timewarp Vulnerability and makes difficulty more stable to counteract burst miners.
