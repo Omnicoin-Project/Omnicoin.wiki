@@ -8,7 +8,7 @@ Specifications:
 
 **Block Time:** 180 Seconds
 
-**Difficulty Retarget:** Kimoto's Gravity Well, so every block.
+**Difficulty Retarget:** Kimoto's Gravity Well before block 150,000. Dark Gravity Wave after block 150,000. Retargets every block.
 
 **Coins Per Block:** 66.85
 
