@@ -6,7 +6,7 @@ After the KGW Timewarp vulnerability is fixed, we plan to publish an official th
 
 We are currently developing a MyBB plugin to integrate omnicoin into forums. Currently, this plugin is able to add verified addresses to a profile and display balances, but we hope future developments will include a full tipping system. Perhaps the MyBB support could be linked to NewPoints in some way.
 
-We are always planning other novelty/innovative features. Among these, we want to release an omnicoin dice game, a mixer/tumbler, and more faucets, etc. Also, tools, calculators and similar software development is always great. See also OmniTrust and Omnicoin Ticker. We would like to implement another very secure online wallet as an alternative to omnicha.in wallet using bitcore.io
+We are always planning other novelty/innovative features. Among these, we want to release an omnicoin dice game, a mixer/tumbler, and more faucets, etc. Also, tools, calculators and similar software development is always great. See also OmniTrust and Omnicoin Ticker. An interesting possibility would be to integrate Omnicoin with Minecraft using a server plugin of some sort. We would like to implement another very secure online wallet as an alternative to omnicha.in wallet using bitcore.io
 
 Now OmnicoinJ is developed and released, we wish to start development of a lightweight, portable wallet based on this.
 
@@ -21,6 +21,6 @@ UPDATE LOG
 
 - We have made the change to DGW and at the same time have added static client support, enabled UPNP and QR codes, and updated the alert private keys. This fixes the KGW Timewarp Vulnerability and makes difficulty more stable to counteract burst miners.
 
-- Android wallet and OmnicoinJ have been released
+- Android wallet and OmnicoinJ have been released.
 
 - Project Rackle, a new block explorer, has been released.
