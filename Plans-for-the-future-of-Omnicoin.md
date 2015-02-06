@@ -8,11 +8,9 @@ We are currently developing a MyBB plugin to integrate omnicoin into forums. Cur
 
 We are always planning other novelty/innovative features. Among these, we want to release an omnicoin dice game, a mixer/tumbler, and more faucets, etc. Also, tools, calculators and similar software development is always great. See also OmniTrust and Omnicoin Ticker. An interesting possibility would be to integrate Omnicoin with Minecraft using a server plugin of some sort. We would like to implement another very secure online wallet as an alternative to omnicha.in wallet using bitcore.io
 
-Now OmnicoinJ is developed and released, we wish to start development of a lightweight, portable wallet based on this.
+Now OmnicoinJ is developed and released, we wish to start development of a lightweight, portable wallet based on this. We are also planning to work on Android and iOS apps based on the Omnicha.in API.
 
-We are planning to work on Android and iOS apps based on the Omnicha.in API.
-
-We are continually working on updates to the official wiki and website, as well as writing tutorials and documentation for the coin.
+We are continually working on updates to the official wiki and website, as well as writing tutorials and documentation for the coin. Ebooks and tutorials based on Omnicoin and related activities such as making money from Omnicoin are needed, to encourage more members to start using the coin.
 
 ---------------------------------------------------------------------------------------------------------
 
