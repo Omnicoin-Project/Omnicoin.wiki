@@ -1,10 +1,7 @@
 # Windows
 ## 1. Download Omnicoin
 Omnicoin for Windows comes packaged as a zip file. At the moment, we only offer the full QT client for the wallet on Windows, and not the standalone daemon (omnicoind).
-The download is currently available from three locations:
-- [GitHub](https://github.com/Omnicoin-Project/Omnicoin/releases/download/v1.0.1/Omnicoin-qt_Windows_x86_64.zip)
-- [Dropbox](https://www.dropbox.com/s/jrmj7fnk5b6wswd/Omnicoin_v2_QT_win.zip?dl=1)
-- [Mediafire](https://www.mediafire.com/?ewny187ih73m8mh)
+You can download it directly from [GitHub](https://github.com/Omnicoin-Project/Omnicoin/releases/download/v0.9.0.0/Omnicoin.Windows.zip).
 
 ## 2. Extract
 Extract the files to a location of your choice. We recommend extracting it to `C:\Program Files (x86)\Omnicoin`.
@@ -16,7 +13,7 @@ In order to make the wallet easily accessible, you may want to create a desktop-
 You can speed up synchronization of the blockchain by adding a couple of the official nodes. We already created a configuration file for you. Press `Win-R` again and write `%AppData%`. Copy `omnicoin.conf` into the folder and start Omnicoin.
 
 # Mac (Instructions coming soon)
-[Dropbox Link](https://www.dropbox.com/s/67b5a1d1tu5jfop/OmniCoin-Qt-Mac.dmg)
+[Download Link](https://github.com/Omnicoin-Project/Omnicoin/releases/download/v0.9.0.0/Omnicoin.OS.X.zip)
 
 # Linux
 ## 1. Install Dependencies
@@ -35,7 +32,7 @@ Enter the directory we just downloaded the source code to using `cd`.
 
     cd Omnicoin/src
 
-Now, use `make` to actually compile the program. We tell `make` to use makefile.unix, which contains instructions for the program on how to compile it correctly. You can also specify `USE_UPNP=-` in order to compile the daemon without UPnP support. If you are going to run this on a server, you are not going to need it. If you do want UPnP support, simply change the minus (-) to a 1.
+Now, use `make` to actually compile the program. We tell `make` to use makefile.unix, which contains instructions for the program on how to compile it correctly. You can also specify `USE_UPNP=-` in order to compile the daemon without UPnP support. If you are going to run this on a server, you are not going to need it. If you do want UPnP support, simply change the minus (-) to a 1. If you want UPnP support, you will also need to install the  libminiupnpc-dev.
 
     make -f makefile.unix USE_UPNP=-
 
