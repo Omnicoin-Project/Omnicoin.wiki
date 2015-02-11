@@ -2,6 +2,6 @@ At 10:30 CET on February 10th, AllCrypt (the dominant OMC exchange) notified the
 
 AllCrypt was running an old version of the Omnicoin client, and was monitoring an old version of the GitHub repository. We are under the impression that they did not upgrade to our latest version. This new version did not contain any security updates, but it also rules out the possibility of a bug in the DGW code (which was released in our newest version).
 
-The malicious blocks were possibly injected by a 51% attack, however this is not our final diagnosis.  We are still figuring out our options, however our planned course of action is to execute our own 51% attack on the network. This will revert the bad blocks that were submitted. This requires downtime for all miners and users of this cryptocurrency.
+The malicious blocks were possibly injected by a 51% attack, however this is not our final diagnosis.  We are still figuring out our options in response to this. 
 
 As of 3:30PM CET today, we are suspending mining on all pools possible and adding more members to the team (for an undetermined amount of time) to facilitate fixing this problem. **Do not attempt to solo mine, rent units, or facilitate in mining on the network until we have fixed this issue.** AllCrypt has suspended trading on the OMC part of their website.
