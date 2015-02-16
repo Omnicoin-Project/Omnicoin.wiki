@@ -1,3 +1,5 @@
 _WORK IN PROGRESS_
 
 This write up will be used when contacting exchanges, other forums, etc. for Omnicoin support. 
+
+Omnicoin's history has been choppy, but our new team have really got the coin making huge progress, and it certainly has huge potential. I believe it would be a great addition to Cryptsy. Omnicoin started as a generic but stable cryptocurrency, but soon interest died down as it was apparently no different to the others. But the new team have refocused on new goals, made plans, and pushed for big innovations. We have fully developed a plugin for MyBB which will soon be added to Hack Forums, the largest MyBB forum on the internet. Once added to HF, it will cause a big boost in trade and popularity - and therefore value and profit to exchanges. We have recently changed to a better difficulty targeting algorithm along with other enhancements, have released a wallet for android, and are always working on our sites (including online wallets, pools, price and mining profitability calculators, block explorers, etc.)
