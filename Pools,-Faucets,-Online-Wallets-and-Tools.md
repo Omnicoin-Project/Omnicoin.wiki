@@ -8,7 +8,7 @@
 * [FreeOmnicoins](http://freeomnicoins.com/) - Come back every hour and roll for a chance to win OMC.
 * [GPT Now](http://gptnow.com/) - Site with ways to earn, and an option to cash out in OMC.
 * [CoinPayments Faucet](http://explorer.coinpayments.net/faucet.php) - Omnicoin faucet by CoinPayments
-* [Omni's Tap](http://omc.rashidalabri.com/) - No-registration faucet run by Calypo
+* [Omni's Tap](http://tap.omnicoiner.com/) - No-registration faucet run by Calypo
 
 ##Tools
 * [Omnicoin Mining Calculator](http://omccalc.herokuapp.com/) - A calculator to determine how much you might earn in a given timeframe. Currently under maintenance.
