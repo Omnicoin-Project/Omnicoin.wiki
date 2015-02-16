@@ -11,5 +11,10 @@ Primary: v0.9 [Omnicoin Windows.zip](https://github.com/Omnicoin-Project/Omnicoi
 v0.9 Signature: [Omnicoin Windows.zip.asc](http://pastie.org/pastes/9889097/text)  
 v0.9 Authenticode: [signing.crt](http://pastie.org/pastes/9889142/text)  
 
+## Android
+Download on the Google Play Store: https://play.google.com/store/apps/details?id=net.meshcollision.wallet.omnicoin
+QR Code: <br />
+<img src="http://i.imgur.com/W6kreCB.png" />
+
 # Anti-Virus
 The OmniCoin executable will be flagged as a variant of `Trojan.BitCoinMiner` or `Win32/BitCoinMiner.BJ`, due to the fact you can use the client to mine OmniCoin. **The file is safe to run! You can always verify the signature if need be.**
