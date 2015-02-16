@@ -8,7 +8,6 @@
 * [Getting Started](https://github.com/Omnicoin-Project/Omnicoin/wiki/Getting-Started)
 * [What is Omnicoin?](https://github.com/Omnicoin-Project/Omnicoin/wiki/What-is-Omnicoin%3F)
 * [Installation Instructions](https://github.com/Omnicoin-Project/Omnicoin/wiki/Installation-Instructions)
-* [Services and Products](https://github.com/Omnicoin-Project/Omnicoin/wiki/Services-and-Products)
 * [Pools, Faucets, Online-Wallets and Tools](https://github.com/Omnicoin-Project/Omnicoin/wiki/Pools,-Faucets,-Online-Wallets-and-Tools)
 * [Frequently Asked Questions](https://github.com/Omnicoin-Project/Omnicoin/wiki/FAQ)
 * [Technical information](https://github.com/Omnicoin-Project/Omnicoin/wiki/Specifications-and-Technical-Information)
