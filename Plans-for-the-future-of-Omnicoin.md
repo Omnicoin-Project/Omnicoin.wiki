@@ -12,7 +12,7 @@ Now OmnicoinJ is developed and released, we wish to start development of a light
 
 We are continually working on updates to the official wiki and website, as well as writing tutorials and documentation for the coin. Ebooks and tutorials based on Omnicoin and related activities such as making money from Omnicoin are needed, to encourage more members to start using the coin.
 
-Another area which could potentially be worked on, is a new miner which is easier to set up.
+Another area which could potentially be worked on, is a new miner which is easier to set up. Of course, we are also currently focusing on improving the code compilation system for Omnicoin itself, potentially including the use of Travis CI, and winsparkle.
 
 ---------------------------------------------------------------------------------------------------------
 
