@@ -28,5 +28,9 @@
 * [Omnichain Wallet](https://omnicha.in/wallet) - An online omnicoin wallet by [Abraham Lincoln](http://www.hackforums.net/member.php?action=profile&uid=1256441)
 * [Allcrypt](https://www.allcrypt.com/market?id=672) can also be used as an online wallet
 
+##Exchanges
+* [Allcrypt's Omnicoin Market](https://www.allcrypt.com/market?id=672)
+* We are currently focusing on getting OMC listed on a larger exchange, such as Cryptsy. If you are able to help in any way, please contact one of the team.
+
 ##Under development
 * [OMC Online wallet](http://www.hackforums.net/showthread.php?tid=4434541) by [Zettabit]
