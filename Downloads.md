@@ -12,7 +12,7 @@ v0.9 Signature: [Omnicoin Windows.zip.asc](http://pastie.org/pastes/9889097/text
 v0.9 Authenticode: [signing.crt](http://pastie.org/pastes/9889142/text)  
 
 ## Android
-Download on the Google Play Store: https://play.google.com/store/apps/details?id=net.meshcollision.wallet.omnicoin
+Download on the Google Play Store: https://play.google.com/store/apps/details?id=net.meshcollision.wallet.omnicoin <br />
 QR Code: <br />
 <img src="http://i.imgur.com/W6kreCB.png" />
 
