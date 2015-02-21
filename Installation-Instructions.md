@@ -1,7 +1,7 @@
 # Windows
 ## 1. Download Omnicoin
 Omnicoin for Windows comes packaged as a zip file. At the moment, we only offer the full QT client for the wallet on Windows, and not the standalone daemon (omnicoind).
-You can download it directly from [GitHub](https://github.com/Omnicoin-Project/Omnicoin/releases/download/v0.9.0.0/Omnicoin.Windows.zip).
+You can download it from the [Downloads Page](https://github.com/Omnicoin-Project/Omnicoin/wiki/Downloads).
 
 ## 2. Extract
 Extract the files to a location of your choice. We recommend extracting it to `C:\Program Files (x86)\Omnicoin`.
@@ -13,7 +13,7 @@ In order to make the wallet easily accessible, you may want to create a desktop-
 You can speed up synchronization of the blockchain by adding a couple of the official nodes. We already created a configuration file for you. Press `Win-R` again and write `%AppData%`. Copy `omnicoin.conf` into the folder and start Omnicoin.
 
 # Mac (Instructions coming soon)
-[Download Link](https://github.com/Omnicoin-Project/Omnicoin/releases/download/v0.9.0.0/Omnicoin.OS.X.zip)
+Download from the [Downloads Page](https://github.com/Omnicoin-Project/Omnicoin/wiki/Downloads)
 
 # Linux
 ## 1. Install Dependencies
