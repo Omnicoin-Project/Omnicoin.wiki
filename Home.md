@@ -14,6 +14,7 @@
 * [Technical information](https://github.com/Omnicoin-Project/Omnicoin/wiki/Specifications-and-Technical-Information)
 * [Getting started with mining](https://github.com/Omnicoin-Project/Omnicoin/wiki/Getting-Started-with-Mining)
 * [Omnicoin Team](https://github.com/Omnicoin-Project/Omnicoin/wiki/Omnicoin-Team)
+* [Plans for the future of Omnicoin](https://github.com/Omnicoin-Project/Omnicoin/wiki/Plans-for-the-future-of-Omnicoin)
 * [Resources](https://github.com/Omnicoin-Project/Omnicoin/wiki/Resources)
 
 ##About Omnicoin
