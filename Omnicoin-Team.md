@@ -34,4 +34,5 @@ You can contact us via:
 - Email: support@omnicoin.net
   * MeshCollider@omnicoin.net
   * Crypto@omnicoin.net
+  * Abe@omnicoin.net
 - HackForums: ([MeshCollider](http://www.hackforums.net/member.php?action=profile&uid=2015410), [Abraham Lincoln](http://www.hackforums.net/member.php?action=profile&uid=1256441), [Doctor Blue](http://www.hackforums.net/member.php?action=profile&uid=1439038), [Crypto](http://www.hackforums.net/member.php?action=profile&uid=1088934))
