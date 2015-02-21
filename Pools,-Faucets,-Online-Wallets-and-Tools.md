@@ -30,6 +30,7 @@
 * [OCL Vanity Gen GUI](http://www.hackforums.net/showthread.php?tid=4303153) - A GUI interface for Vanity Gen, used for creating custom addresses. Has support for OMC. 
 * [Omnicoin Graphics Resources Compiled by VirusTotal](http://www.hackforums.net/showthread.php?tid=4212625) - A collection of Omnicoin graphics.
 * [Omnichain Desktop Frontend](http://www.hackforums.net/showthread.php?tid=4580743) - A simple desktop wallet using Omnicha.in's API. Use at own risk.
+* [Omnicoin Clicker](http://click.omnicoiner.com/) - an addictive game based around mining OMC
 
 ##Online Wallets
 * [Omnichain Wallet](https://omnicha.in/wallet) - An online omnicoin wallet by [Abraham Lincoln](http://www.hackforums.net/member.php?action=profile&uid=1256441)
