@@ -36,3 +36,4 @@ You can contact us via:
   * Crypto@omnicoin.net
   * Abe@omnicoin.net
 - HackForums: ([MeshCollider](http://www.hackforums.net/member.php?action=profile&uid=2015410), [Abraham Lincoln](http://www.hackforums.net/member.php?action=profile&uid=1256441), [Doctor Blue](http://www.hackforums.net/member.php?action=profile&uid=1439038), [Crypto](http://www.hackforums.net/member.php?action=profile&uid=1088934))
+- Keybase.io: ([MeshCollider](https://keybase.io/meshcollider), [Abraham Lincoln](https://keybase.io/abelincoln), [Doctor Blue](https://keybase.io/doctorblue), [Crypto](https://keybase.io/sushi))
