@@ -32,3 +32,4 @@ Head over to the [getting started](https://github.com/Omnicoin-Project/Omnicoin/
 - [Official Block explorer](https://omnicha.in/)
 - [Hackforums Official Omnicoin thread](http://www.hackforums.net/showthread.php?tid=4431541)
 - [Bitcointalk Official Omnicoin thread](https://bitcointalk.org/index.php?topic=962832.0)
+- [Omnicoin Subreddit](http://www.reddit.com/r/omnicoin)
