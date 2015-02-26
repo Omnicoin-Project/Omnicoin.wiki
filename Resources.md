@@ -8,11 +8,11 @@ Omnicoin resources
 - 512 x 512 - http://i.imgur.com/KF3Qv2y.png
 - 254 x 154 - http://i.imgur.com/p9swAxG.png
 
-![OMC Seperator](http://i.imgur.com/aRlEcOu.png)
+![OMC Seperator](http://i.imgur.com/53AAT4y.png)
 
-Seperator - http://i.imgur.com/aRlEcOu.png / http://i.imgur.com/GUZ4akr.png
+Seperator - http://i.imgur.com/53AAT4y.png / http://i.imgur.com/53AAT4y.png
 
-![OMC Seperator](http://i.imgur.com/aRlEcOu.png)
+![OMC Seperator](http://i.imgur.com/53AAT4y.png)
 
 Omnicoin-qt Splash Screen - http://i.imgur.com/ikxGcIw.png
 
