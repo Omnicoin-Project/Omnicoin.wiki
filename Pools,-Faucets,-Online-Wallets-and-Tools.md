@@ -8,6 +8,7 @@
 ##Block Explorers
 * [Omnichain](https://omnicha.in/) - The official block explorer, run by Abraham Lincoln
 * [Project Rackle](http://rackle.net/) - A new block explorer developed by Doctor Blue
+* [Coin Payments block explorer](http://explorer.coinpayments.net/index.php?chain=5) - an Omnicoin block explorer run by CoinPayments
 
 ##Faucets
 * [FreeOmnicoins](http://freeomnicoins.com/) - Come back every hour and roll for a chance to win OMC.
