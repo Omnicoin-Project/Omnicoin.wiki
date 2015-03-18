@@ -1,7 +1,0 @@
-At 10:30 CET on February 10th, AllCrypt (the dominant OMC exchange) notified the OmniCoin community that **approximately 2.5 million OMC was taken from the AllCrypt system**. 2 BTC worth was converted, and the rest was withdrawn into an OMC wallet. The attacker used an anonymous account on AllCrypt to complete these transactions, thus no specific information was logged about him/her.
-
-AllCrypt was running an old version of the Omnicoin client, and was monitoring an old version of the GitHub repository. We are under the impression that they did not upgrade to our latest version. This new version did not contain any security updates, but it also rules out the possibility of a bug in the DGW code (which was released in our newest version).
-
-The malicious blocks were possibly injected by a 51% attack, however this is not our final diagnosis.  We are still figuring out our options in response to this. 
-
-As of 3:30PM CET today, we are suspending mining on all pools possible and adding more members to the team (for an undetermined amount of time) to facilitate fixing this problem. **Do not attempt to solo mine, rent units, or facilitate in mining on the network until we have fixed this issue.** AllCrypt has suspended trading on the OMC part of their website.
