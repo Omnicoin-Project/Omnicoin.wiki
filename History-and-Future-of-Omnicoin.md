@@ -22,6 +22,8 @@ Another area which could potentially be worked on, is a new miner which is easie
 HISTORY
 ==========
 
+- 5th April 2014, at 12:00:00 UTC, Omnicoin v2 was released. V2 was released due to bad planning of V1, and is a complete relaunch of Omnicoin (the old blockchain and coins are incompatible with V2).
+
 - 15th January 2015, Project Rackle, a new block explorer, was been released.
 
 - 23rd January 2015, Android wallet and OmnicoinJ have been released.
