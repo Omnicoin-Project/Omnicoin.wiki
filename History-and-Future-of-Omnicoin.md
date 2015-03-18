@@ -22,7 +22,9 @@ Another area which could potentially be worked on, is a new miner which is easie
 HISTORY
 ==========
 
-- 5th April 2014, at 12:00:00 UTC, Omnicoin v2 was released. V2 was released due to bad planning of V1, and is a complete relaunch of Omnicoin (the old blockchain and coins are incompatible with V2).
+- 12th December 2013, Omnicoin V1 was launched. This coin was replaced by V2 (see below), but the idea and basis of the coin was founded on this release. The original announcement thread can be found here: http://www.hackforums.net/showthread.php?tid=3923174
+
+- 5th April 2014, at 12:00:00 UTC, Omnicoin v2 was released. V2 was released due to bad planning of V1, and is a complete relaunch of Omnicoin (the old blockchain and coins are incompatible with V2). The V2 launch thread can be found here: http://www.hackforums.net/showthread.php?tid=4068253
 
 - 15th January 2015, Project Rackle, a new block explorer, was been released.
 
