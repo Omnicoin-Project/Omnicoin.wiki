@@ -1,3 +1,6 @@
+FUTURE
+======
+
 We want to develop a new desktop wallet program. This new software will be more secure and stable, and will fix issues such as the current wallet hanging on close. We currently plan these new features: a chatbox, wallet theme changer, ability to easily export/print private keys, ability to add notes to transactions (omnicha.in API?), ability to import and export the wallet.dat (and perhaps, the ability to dump private keys from a wallet.dat without importing), dynamic peer finding system, DNS, or something similar. We also need a URI scheme for Omnicoin, which a tipping system could be based on in the future.
 
 We need a more reliable system for cross compilation of the wallet to all operating systems.
@@ -16,7 +19,7 @@ Another area which could potentially be worked on, is a new miner which is easie
 
 ---------------------------------------------------------------------------------------------------------
 
-UPDATE LOG
+HISTORY
 ==========
 
 - We have made the change to DGW and at the same time have added static client support, enabled UPNP and QR codes, and updated the alert private keys. This fixes the KGW Timewarp Vulnerability and makes difficulty more stable to counteract burst miners.
