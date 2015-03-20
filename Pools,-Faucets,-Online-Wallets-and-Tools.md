@@ -24,6 +24,7 @@
 * [CoinPayments Block Explorer](http://explorer.coinpayments.net/index.php?chain=5) - Block explorer by CoinPayments.net
 * [OMC-Live](http://omc-live.com/) - A live updating page of prices and pool stats.
 * [OMC-Rates](http://omc-rates.com/) - A live updating Omnicoin price page.
+* [OMC Ticker](http://omcticker.com) - A live OMC - BTC - USD price ticker
 * [API](https://omnicha.in/api) - An extensive API, part of Omnicha.in
 
 ##Miscellaneous
