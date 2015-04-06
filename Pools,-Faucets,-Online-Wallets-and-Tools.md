@@ -4,6 +4,7 @@
 * [QuackPool](http://pool.quackcloud.com/) - A new pool run by [High On Quack](http://www.hackforums.net/member.php?action=profile&uid=2053189)
 * [MineOmni](http://mineomni.pw/) - A mining pool run by [.Matt](http://www.hackforums.net/member.php?action=profile&uid=1354902)
 * [OMC on MinerPools](http://omni.minerpools.com)
+* [Fortune Pool](http://pool.omnicoin.net)
 
 ##Block Explorers
 * [Omnichain](https://omnicha.in/) - The official block explorer, run by Abraham Lincoln
