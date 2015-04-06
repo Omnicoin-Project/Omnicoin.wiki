@@ -1,9 +1,7 @@
 ##Pools
 * [Project Sparkle](http://pool.omnicoin.cc) - Doctor Blue's mining pool.
 * [Omnichain Pool](https://omnicha.in/pool) - Mining pool on Omnichain, codenamed Fluffy Pool, run by Abraham Lincoln.
-* [QuackPool](http://pool.quackcloud.com/) - A new pool run by [High On Quack](http://www.hackforums.net/member.php?action=profile&uid=2053189)
 * [MineOmni](http://mineomni.pw/) - A mining pool run by [.Matt](http://www.hackforums.net/member.php?action=profile&uid=1354902)
-* [OMC on MinerPools](http://omni.minerpools.com)
 * [Fortune Pool](http://pool.omnicoin.net)
 
 ##Block Explorers
