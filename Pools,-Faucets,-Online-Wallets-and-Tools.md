@@ -3,6 +3,7 @@
 * [Omnichain Pool](https://omnicha.in/pool) - Mining pool on Omnichain, codenamed Fluffy Pool, run by Abraham Lincoln.
 * [MineOmni](http://mineomni.pw/) - A mining pool run by [.Matt](http://www.hackforums.net/member.php?action=profile&uid=1354902)
 * [Fortune Pool](http://pool.omnicoin.net)
+*[Hash-to-coins](https://hash-to-coins.com/index.php)
 
 ##Block Explorers
 * [Omnichain](https://omnicha.in/) - The official block explorer, run by Abraham Lincoln
