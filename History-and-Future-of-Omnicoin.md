@@ -38,5 +38,7 @@ HISTORY
 
 - 18th March 2015, OMC was listed on Bittrex's exchange. https://bittrex.com/Market/Index?MarketName=BTC-OMC
 
+- Omnicoin was listed on CoinWarz and BraveNewCoin
+
 - 18th April 2015, OMC now has a paper wallet.
 https://walletgenerator.net/?currency=Omnicoin
