@@ -37,3 +37,6 @@ HISTORY
 - 21st February 2015, Published an official OMC thread on bitcointalk.org, found here: https://bitcoin-forums.net/index.php?topic=962832.0
 
 - 18th March 2015, OMC was listed on Bittrex's exchange. https://bittrex.com/Market/Index?MarketName=BTC-OMC
+
+- 18th April 2015, OMC now has a paper wallet.
+https://walletgenerator.net/?currency=Omnicoin
