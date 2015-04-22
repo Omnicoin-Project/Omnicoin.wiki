@@ -37,6 +37,12 @@ _If you want to generate a custom OMC address using vanitygen, use this command:
 
 _(Replace Pattern with whatever you want at the start of your address.)_
 
+###URI Scheme
+Omnicoin URIs are formed with an Omnicoin address and some optional parameters, such as amount and label.
+Example: `omnicoin:oMeshU9A7psVWNajjzdogeaRmY2xaGMuRA?amount=100&message=donation&label=MeshCollider`
+
+The team are working on having Omnicoin-qt, OmniLite and Electrum clients supporting the URI scheme.
+
 ###Setting up nodes
 - [Windows VPS](http://www.hackforums.net/showthread.php?tid=4221189)
 - [Unix VPS](http://www.hackforums.net/showthread.php?tid=4212850)
