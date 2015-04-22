@@ -39,8 +39,7 @@ _(Replace Pattern with whatever you want at the start of your address.)_
 
 ###URI Scheme
 Omnicoin URIs are formed with an Omnicoin address and some optional parameters, such as amount and label.
-Example: <br />
-`omnicoin:oMeshU9A7psVWNajjzdogeaRmY2xaGMuRA?amount=100&message=donation&label=MeshCollider`
+Example: `omnicoin:oMeshU9A7psVWNajjzdogeaRmY2xaGMuRA?amount=100&message=donation&label=MeshCollider`
 
 The team are working on having Omnicoin-qt, OmniLite and Electrum clients supporting the URI scheme.
 
