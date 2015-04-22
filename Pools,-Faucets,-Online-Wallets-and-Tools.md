@@ -43,7 +43,7 @@
 * [Bittrex's Omnicoin Market](https://bittrex.com/Market/Index?MarketName=BTC-OMC)
 * We are currently focusing on getting OMC listed on other exchanges, such as Cryptsy, as part of our expansion. IF you can help in any way, please contact the team.
 
-##Market Cap sites
+##Statistics sites
 * [BraveNewCoin](http://bravenewcoin.com/omnicoin/)
 * [CoinMarketCap](http://coinmarketcap.com/currencies/omnicoin/)
 * <s>[CryptoCoinRank](http://www.cryptocoinrank.com/OmniCoin)</s>
@@ -51,6 +51,7 @@
 * [CryptoCoinCharts](http://www.cryptocoincharts.info/coins/show/omc)
 * [Crypto-Coins-Table](http://crypto-coins-table.com/coins/OMC/OmniCoin.html)
 * <s>[CoinGecko]()</s>
+* [CoinWarz](http://www.coinwarz.com/cryptocurrency/coins/omnicoin)
 
 ##Under development
 * [OMC Online wallet](http://www.hackforums.net/showthread.php?tid=4434541) by [Zettabit]
