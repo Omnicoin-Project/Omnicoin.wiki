@@ -3,19 +3,21 @@ FUTURE
 
 We want to develop a new desktop wallet program. This new software will be more secure and stable, and will fix issues such as the current wallet hanging on close. We currently plan these new features: a chatbox, wallet theme changer, ability to easily export/print private keys, ability to add notes to transactions (omnicha.in API?), ability to import and export the wallet.dat (and perhaps, the ability to dump private keys from a wallet.dat without importing), dynamic peer finding system, DNS, or something similar. We also need a URI scheme for Omnicoin, which a tipping system could be based on in the future.
 
-We need a more reliable system for cross compilation of the wallet to all operating systems.
+We need a more reliable system for cross compilation of the wallet to all operating systems. Currently, the linux wallet must be built from source and only supports a few distros, and the mac wallet also has issues. We need to fix these issues and allow the linux wallet to support all distros.
 
-We also plan to outreach to other MyBB forums for their support of "The Official coin for MyBB communities". The MyBB Plugin (see below), should allow expansion to other forums (other than HackForums - which we hope to see the plugin released on soon), but we also plan to expand to new exchanges (e.g. Cryptsy) where more serious exchangers would be exposed to the coin, and Mining sites such as CoinWarz where miners would be able to compare Omnicoin with a range of other cryptocurrencies mining profitability. Sites where voting is involved require a lot of community support so if we propose these coins to such sites, we will require some advertising (probably on HackForums in The Lounge or similar).
+We also plan to outreach to other MyBB forums for their support of "The Official coin for MyBB communities". The MyBB Plugin (see below), should allow expansion to other forums (other than HackForums - which we hope to see the plugin released on soon), but we also plan to expand to new exchanges (e.g. Cryptsy) where more serious exchangers would be exposed to the coin. Sites where voting is involved require a lot of community support so if we propose these coins to such sites, we will require some advertising (probably on HackForums in The Lounge or similar). Any exposure for Omnicoin will boost its popularity so more market cap sites, forums, etc. are beneficial.
 
 We are currently developing a MyBB plugin to integrate omnicoin into forums. Currently, this plugin is able to add verified addresses to a profile and display balances, but we hope future developments will include a full tipping system, price ticker, the ability for full market integration and payment system, a news/announcement page and perhaps even a faucet. Perhaps the MyBB support could be linked to NewPoints in some way.
 
 We are always planning other novelty/innovative features. Among these, we want to release an omnicoin dice game, a mixer/tumbler, and more faucets, etc. Also, tools, calculators and similar software development is always great. See also OmniTrust and Omnicoin Ticker. An interesting possibility would be to integrate Omnicoin with Minecraft using a server plugin of some sort. We would like to implement another very secure online wallet as an alternative to omnicha.in wallet using bitcore.io
 
-Now OmnicoinJ is developed and released, we wish to start development of a lightweight, portable wallet based on this. We are also planning to work on Android and iOS apps based on the Omnicha.in API. Other Innovations would include a chrome browser plugin based on the omnicha.in API.
+We have plans for a lightweight wallet based on MultiBit, and another based on Electrum for Omnicoin. The android wallet needs to be updated to include paper wallet sweep, now that Omnicoin has a paper wallet generator. Other Innovations would include a chrome browser plugin based on the omnicha.in API.
 
 We are continually working on updates to the official wiki and website, as well as writing tutorials and documentation for the coin. Ebooks and tutorials based on Omnicoin and related activities such as making money from Omnicoin are needed, to encourage more members to start using the coin.
 
 Another area which could potentially be worked on, is a new miner which is easier to set up. Of course, we are also currently focusing on improving the code compilation system for Omnicoin itself, potentially including the use of Travis CI, and winsparkle.
+
+We also have plans for more novelty games, gambling sites, faucets, mixers, etc.
 
 ---------------------------------------------------------------------------------------------------------
 
@@ -38,7 +40,9 @@ HISTORY
 
 - 18th March 2015, OMC was listed on Bittrex's exchange. https://bittrex.com/Market/Index?MarketName=BTC-OMC
 
-- Omnicoin was listed on CoinWarz and BraveNewCoin
+- 21st March 2015, The first Omnicoin dice game, Omnichain Casino, was released. http://omnicha.in/casino
+
+- Omnicoin was listed on CoinWarz, BraveNewCoin and numerous other market cap/info/stats sites.
 
 - 18th April 2015, OMC now has a paper wallet.
 https://walletgenerator.net/?currency=Omnicoin
