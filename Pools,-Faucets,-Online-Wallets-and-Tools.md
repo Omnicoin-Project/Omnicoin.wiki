@@ -26,6 +26,7 @@
 * [OMC-Rates](http://omc-rates.com/) - A live updating Omnicoin price page.
 * [OMC Ticker](http://omcticker.com) - A live OMC - BTC - USD price ticker
 * [API](https://omnicha.in/api) - An extensive API, part of Omnicha.in
+* [CountMyCrypto](http://www.countmycrypto.com/#OMC) - Cryptocurrency calculator and altcoin monitor.
 
 ##Miscellaneous
 * [Omnicoin Dynamic Image](http://www.hackforums.net/showthread.php?tid=4200289) - Dynamic stats on OMC. (Do not use this on HF, since dynamic images aren't allowed in sigs)
@@ -41,6 +42,15 @@
 ##Exchanges
 * [Bittrex's Omnicoin Market](https://bittrex.com/Market/Index?MarketName=BTC-OMC)
 * We are currently focusing on getting OMC listed on other exchanges, such as Cryptsy, as part of our expansion. IF you can help in any way, please contact the team.
+
+##Market Cap sites
+* [BraveNewCoin](http://bravenewcoin.com/omnicoin/)
+* [CoinMarketCap](http://coinmarketcap.com/currencies/omnicoin/)
+* <s>[CryptoCoinRank](http://www.cryptocoinrank.com/OmniCoin)</s>
+* [WorldCoinIndex](http://www.worldcoinindex.com/coin/omnicoin)
+* [CryptoCoinCharts](http://www.cryptocoincharts.info/coins/show/omc)
+* [Crypto-Coins-Table](http://crypto-coins-table.com/coins/OMC/OmniCoin.html)
+* <s>[CoinGecko]()</s>
 
 ##Under development
 * [OMC Online wallet](http://www.hackforums.net/showthread.php?tid=4434541) by [Zettabit]
