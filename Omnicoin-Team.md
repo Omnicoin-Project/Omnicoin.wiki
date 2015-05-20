@@ -6,7 +6,6 @@ The Omnicoin Team
 - [**Doctor Blue**](http://www.hackforums.net/member.php?action=profile&uid=1439038)
 - [**Abraham Lincoln**](http://www.hackforums.net/member.php?action=profile&uid=1256441)
 - [**Omniscient**](http://www.hackforums.net/member.php?action=profile&uid=1)
-- [**Indebitus**](http://www.hackforums.net/member.php?action=profile&uid=2458758)
 
 ###Honorable Mentions
 (These aren't _technically_ official members of the Omnicoin team, but have helped OMC in a big way)
