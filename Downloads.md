@@ -16,5 +16,8 @@ Download on the Google Play Store: https://play.google.com/store/apps/details?id
 QR Code: <br />
 <img src="http://i.imgur.com/W6kreCB.png" />
 
+## Lightweight Wallet (multibit style)
+You can find all downloads here: https://github.com/MeshCollider/OmniLite/releases
+
 # Anti-Virus
 The OmniCoin executable will be flagged as a variant of `Trojan.BitCoinMiner` or `Win32/BitCoinMiner.BJ`, due to the fact you can use the client to mine OmniCoin. **The file is safe to run! You can always verify the signature if need be.**
