@@ -5,6 +5,7 @@ The Omnicoin Team
 - [**Crypto™**](http://www.hackforums.net/member.php?action=profile&uid=1088934)
 - [**Doctor Blue**](http://www.hackforums.net/member.php?action=profile&uid=1439038)
 - [**Abraham Lincoln**](http://www.hackforums.net/member.php?action=profile&uid=1256441)
+- [**Magicmann**](http://hackforums.net/member.php?action=profile&uid=1964831)
 - [**Omniscient**](http://www.hackforums.net/member.php?action=profile&uid=1)
 
 ###Honorable Mentions
