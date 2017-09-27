@@ -1,10 +1,12 @@
+## Omnicoin is no longer maintained or distributed, and is unlikely to be active. You're welcome to peruse this nonetheless, but this is more for historical reference. 
+
 <div align="center">
 <h1>Welcome to the Omnicoin Wiki</h1>
 
 <img src="http://s27.postimg.org/5o7jqu103/omc.png" />
 </div>
 
-##Table of Contents
+## Table of Contents
 * [Getting Started](https://github.com/Omnicoin-Project/Omnicoin/wiki/Getting-Started)
 * [What is Omnicoin?](https://github.com/Omnicoin-Project/Omnicoin/wiki/What-is-Omnicoin%3F)
 * [Installation Instructions](https://github.com/Omnicoin-Project/Omnicoin/wiki/Installation-Instructions)
@@ -17,7 +19,7 @@
 * [The History and Future of Omnicoin](https://github.com/Omnicoin-Project/Omnicoin/wiki/History-and-Future-of-Omnicoin)
 * [Resources](https://github.com/Omnicoin-Project/Omnicoin/wiki/Resources)
 
-##About Omnicoin
+## About Omnicoin
 Omnicoin was released in April 2014. It is based on Leafcoin which is forked from litecoin. It is a secure, instant, digital currency.
 
 Omnicoin is an experiment in the creation, implementation, and integration of a cryptocurrency with MyBB community software in mind. 
@@ -26,7 +28,7 @@ With a new launch of version 2 (OMCv2), a new team, and renewed focus Omnicoin p
 
 Head over to the [getting started](https://github.com/Omnicoin-Project/Omnicoin/wiki/Getting-Started) page now!
 
-##Official Sites:
+## Official Sites:
 - [Official Omnicoin site](http://www.omnicoin.org/)
 - [Omnicoin Github project](https://github.com/Omnicoin-Project)
 - [Official Block explorer](https://omnicha.in/)
